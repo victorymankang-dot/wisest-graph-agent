@@ -1,0 +1,7634 @@
+{
+ "nodes": {
+  "1장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 1"
+   ]
+  },
+  "2장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 2"
+   ]
+  },
+  "3장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 3"
+   ]
+  },
+  "4장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 4"
+   ]
+  },
+  "5장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 5"
+   ]
+  },
+  "6장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 6"
+   ]
+  },
+  "7장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 7"
+   ]
+  },
+  "8장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 8"
+   ]
+  },
+  "9장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 9"
+   ]
+  },
+  "10장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 10"
+   ]
+  },
+  "11장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 11"
+   ]
+  },
+  "12장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 12"
+   ]
+  },
+  "13장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 13"
+   ]
+  },
+  "14장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 14"
+   ]
+  },
+  "15장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 15"
+   ]
+  },
+  "16장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 16"
+   ]
+  },
+  "17장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 17"
+   ]
+  },
+  "18장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 18"
+   ]
+  },
+  "19장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 19"
+   ]
+  },
+  "20장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 20"
+   ]
+  },
+  "21장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 21"
+   ]
+  },
+  "22장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 22"
+   ]
+  },
+  "23장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 23"
+   ]
+  },
+  "24장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 24"
+   ]
+  },
+  "25장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 25"
+   ]
+  },
+  "26장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 26"
+   ]
+  },
+  "27장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 27"
+   ]
+  },
+  "28장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 28"
+   ]
+  },
+  "29장": {
+   "type": "Chapter",
+   "aliases": [
+    "Chapter 29"
+   ]
+  },
+  "저자 후기": {
+   "type": "Chapter",
+   "aliases": [
+    "Afterword"
+   ]
+  },
+  "베르그송": {
+   "type": "Thinker",
+   "aliases": [
+    "Bergson",
+    "베르크손"
+   ]
+  },
+  "들뢰즈": {
+   "type": "Thinker",
+   "aliases": [
+    "Deleuze"
+   ]
+  },
+  "스피노자": {
+   "type": "Thinker",
+   "aliases": [
+    "Spinoza"
+   ]
+  },
+  "주역": {
+   "type": "Thinker",
+   "aliases": [
+    "I Ching",
+    "역경",
+    "周易"
+   ]
+  },
+  "장자": {
+   "type": "Thinker",
+   "aliases": [
+    "Zhuangzi",
+    "莊子"
+   ]
+  },
+  "칸트": {
+   "type": "Thinker",
+   "aliases": [
+    "Kant"
+   ]
+  },
+  "니체": {
+   "type": "Thinker",
+   "aliases": [
+    "Nietzsche"
+   ]
+  },
+  "키르케고르": {
+   "type": "Thinker",
+   "aliases": [
+    "Kierkegaard"
+   ]
+  },
+  "하이데거": {
+   "type": "Thinker",
+   "aliases": [
+    "Heidegger"
+   ]
+  },
+  "뢰비트": {
+   "type": "Thinker",
+   "aliases": [
+    "Löwith"
+   ]
+  },
+  "괴테": {
+   "type": "Thinker",
+   "aliases": [
+    "Goethe"
+   ]
+  },
+  "헤겔": {
+   "type": "Thinker",
+   "aliases": [
+    "Hegel"
+   ]
+  },
+  "헤라클레이토스": {
+   "type": "Thinker",
+   "aliases": [
+    "Heraclitus"
+   ]
+  },
+  "공자": {
+   "type": "Thinker",
+   "aliases": [
+    "Confucius",
+    "孔子"
+   ]
+  },
+  "맹자": {
+   "type": "Thinker",
+   "aliases": [
+    "Mencius",
+    "孟子"
+   ]
+  },
+  "노자": {
+   "type": "Thinker",
+   "aliases": [
+    "Laozi",
+    "老子"
+   ]
+  },
+  "유교 전통": {
+   "type": "Thinker",
+   "aliases": [
+    "Confucianism",
+    "유교"
+   ]
+  },
+  "여불위": {
+   "type": "Thinker",
+   "aliases": [
+    "呂氏春秋"
+   ]
+  },
+  "불교": {
+   "type": "Thinker",
+   "aliases": [
+    "Buddhism",
+    "붓다"
+   ]
+  },
+  "프루스트": {
+   "type": "Thinker",
+   "aliases": [
+    "Proust"
+   ]
+  },
+  "하위징아": {
+   "type": "Thinker",
+   "aliases": [
+    "Huizinga"
+   ]
+  },
+  "모라벡": {
+   "type": "Thinker",
+   "aliases": [
+    "Moravec"
+   ]
+  },
+  "카너먼": {
+   "type": "Thinker",
+   "aliases": [
+    "Kahneman"
+   ]
+  },
+  "포퍼": {
+   "type": "Thinker",
+   "aliases": [
+    "Popper"
+   ]
+  },
+  "위너": {
+   "type": "Thinker",
+   "aliases": [
+    "Wiener"
+   ]
+  },
+  "데카르트": {
+   "type": "Thinker",
+   "aliases": [
+    "Descartes"
+   ]
+  },
+  "카네기": {
+   "type": "Thinker",
+   "aliases": [
+    "Carnegie"
+   ]
+  },
+  "플라톤": {
+   "type": "Thinker",
+   "aliases": [
+    "Plato"
+   ]
+  },
+  "소크라테스": {
+   "type": "Thinker",
+   "aliases": [
+    "Socrates"
+   ]
+  },
+  "리만": {
+   "type": "Thinker",
+   "aliases": [
+    "Riemann"
+   ]
+  },
+  "마르크스": {
+   "type": "Thinker",
+   "aliases": [
+    "Marx"
+   ]
+  },
+  "둔스 스코투스": {
+   "type": "Thinker",
+   "aliases": [
+    "Duns Scotus"
+   ]
+  },
+  "가타리": {
+   "type": "Thinker",
+   "aliases": [
+    "Guattari"
+   ]
+  },
+  "바르트": {
+   "type": "Thinker",
+   "aliases": [
+    "Barth"
+   ]
+  },
+  "그레이엄": {
+   "type": "Thinker",
+   "aliases": [
+    "Graham"
+   ]
+  },
+  "멍거": {
+   "type": "Thinker",
+   "aliases": [
+    "Munger"
+   ]
+  },
+  "버핏": {
+   "type": "Thinker",
+   "aliases": [
+    "Buffett",
+    "버핏 회장"
+   ]
+  },
+  "슈뢰더": {
+   "type": "Thinker",
+   "aliases": [
+    "Schroeder"
+   ]
+  },
+  "하우절": {
+   "type": "Thinker",
+   "aliases": [
+    "Housel"
+   ]
+  },
+  "『창조적 진화』": {
+   "type": "Work",
+   "aliases": [
+    "창조적 진화",
+    "Creative Evolution"
+   ],
+   "author": "베르그송"
+  },
+  "『물질과 기억』": {
+   "type": "Work",
+   "aliases": [
+    "물질과 기억",
+    "Matter and Memory"
+   ],
+   "author": "베르그송"
+  },
+  "『도덕과 종교의 두 원천』": {
+   "type": "Work",
+   "aliases": [
+    "도덕과 종교의 두 원천",
+    "두 원천",
+    "The Two Sources of Morality and Religion",
+    "Two Sources"
+   ],
+   "author": "베르그송"
+  },
+  "『웃음』": {
+   "type": "Work",
+   "aliases": [
+    "웃음",
+    "Le Rire"
+   ],
+   "author": "베르그송"
+  },
+  "『의식에 직접 주어진 것들에 관한 시론』": {
+   "type": "Work",
+   "aliases": [
+    "의식에 직접 주어진 것들에 관한 시론",
+    "시론",
+    "Time and Free Will"
+   ],
+   "author": "베르그송"
+  },
+  "『정신적 에너지』": {
+   "type": "Work",
+   "aliases": [
+    "정신적 에너지",
+    "의식과 생명",
+    "Mind-Energy",
+    "Life and Consciousness"
+   ],
+   "author": "베르그송"
+  },
+  "『사유와 운동』": {
+   "type": "Work",
+   "aliases": [
+    "사유와 운동",
+    "형이상학 입문",
+    "Introduction to Metaphysics",
+    "The Creative Mind"
+   ],
+   "author": "베르그송"
+  },
+  "『베르그송주의』": {
+   "type": "Work",
+   "aliases": [
+    "베르그송주의",
+    "Bergsonism"
+   ],
+   "author": "들뢰즈"
+  },
+  "『차이와 반복』": {
+   "type": "Work",
+   "aliases": [
+    "차이와 반복",
+    "Difference and Repetition"
+   ],
+   "author": "들뢰즈"
+  },
+  "『니체와 철학』": {
+   "type": "Work",
+   "aliases": [
+    "니체와 철학",
+    "Nietzsche and Philosophy"
+   ],
+   "author": "들뢰즈"
+  },
+  "『의미의 논리』": {
+   "type": "Work",
+   "aliases": [
+    "의미의 논리",
+    "The Logic of Sense"
+   ],
+   "author": "들뢰즈"
+  },
+  "『프루스트와 기호들』": {
+   "type": "Work",
+   "aliases": [
+    "프루스트와 기호들",
+    "Proust and Signs"
+   ],
+   "author": "들뢰즈"
+  },
+  "『스피노자의 철학』": {
+   "type": "Work",
+   "aliases": [
+    "스피노자의 철학",
+    "실천철학",
+    "Spinoza: Practical Philosophy"
+   ],
+   "author": "들뢰즈"
+  },
+  "『내재성: 하나의 삶』": {
+   "type": "Work",
+   "aliases": [
+    "내재성: 하나의 삶",
+    "Immanence: A Life"
+   ],
+   "author": "들뢰즈"
+  },
+  "『천 개의 고원』": {
+   "type": "Work",
+   "aliases": [
+    "천 개의 고원",
+    "A Thousand Plateaus"
+   ],
+   "author": "들뢰즈"
+  },
+  "『철학이란 무엇인가』": {
+   "type": "Work",
+   "aliases": [
+    "철학이란 무엇인가",
+    "What Is Philosophy?"
+   ],
+   "author": "들뢰즈"
+  },
+  "『안티 오이디푸스』": {
+   "type": "Work",
+   "aliases": [
+    "안티 오이디푸스",
+    "Anti-Oedipus"
+   ],
+   "author": "들뢰즈"
+  },
+  "『에티카』": {
+   "type": "Work",
+   "aliases": [
+    "에티카",
+    "윤리학",
+    "Ethics",
+    "Ethica"
+   ],
+   "author": "스피노자"
+  },
+  "『신학정치론』": {
+   "type": "Work",
+   "aliases": [
+    "신학정치론",
+    "Theological-Political Treatise"
+   ],
+   "author": "스피노자"
+  },
+  "『정치론』": {
+   "type": "Work",
+   "aliases": [
+    "정치론",
+    "Political Treatise"
+   ],
+   "author": "스피노자"
+  },
+  "『주역 경문』": {
+   "type": "Work",
+   "aliases": [
+    "주역 경문",
+    "괘사",
+    "효사",
+    "대상전",
+    "단전",
+    "line texts"
+   ],
+   "author": "주역"
+  },
+  "『계사전』": {
+   "type": "Work",
+   "aliases": [
+    "계사전",
+    "Great Commentary",
+    "繫辭傳"
+   ],
+   "author": "주역"
+  },
+  "『서괘전』": {
+   "type": "Work",
+   "aliases": [
+    "서괘전",
+    "Sequence of the Hexagrams",
+    "序卦傳"
+   ],
+   "author": "주역"
+  },
+  "『문언전』": {
+   "type": "Work",
+   "aliases": [
+    "문언전",
+    "Commentary on the Words of the Text",
+    "文言傳"
+   ],
+   "author": "주역"
+  },
+  "『설괘전』": {
+   "type": "Work",
+   "aliases": [
+    "설괘전",
+    "Discussion of the Trigrams",
+    "說卦傳"
+   ],
+   "author": "주역"
+  },
+  "『장자(책)』": {
+   "type": "Work",
+   "aliases": [
+    "장자(책)",
+    "莊子",
+    "the *Zhuangzi*"
+   ],
+   "author": "장자"
+  },
+  "『판단력 비판』": {
+   "type": "Work",
+   "aliases": [
+    "판단력 비판",
+    "Critique of Judgment"
+   ],
+   "author": "칸트"
+  },
+  "『실천이성 비판』": {
+   "type": "Work",
+   "aliases": [
+    "실천이성 비판",
+    "Critique of Practical Reason"
+   ],
+   "author": "칸트"
+  },
+  "『도덕형이상학 정초』": {
+   "type": "Work",
+   "aliases": [
+    "도덕형이상학 정초",
+    "Groundwork of the Metaphysics of Morals"
+   ],
+   "author": "칸트"
+  },
+  "『즐거운 학문』": {
+   "type": "Work",
+   "aliases": [
+    "즐거운 학문",
+    "The Gay Science"
+   ],
+   "author": "니체"
+  },
+  "『이 사람을 보라』": {
+   "type": "Work",
+   "aliases": [
+    "이 사람을 보라",
+    "Ecce Homo"
+   ],
+   "author": "니체"
+  },
+  "『그리스 비극 시대의 철학』": {
+   "type": "Work",
+   "aliases": [
+    "그리스 비극 시대의 철학",
+    "Philosophy in the Tragic Age of the Greeks"
+   ],
+   "author": "니체"
+  },
+  "『두려움과 떨림』": {
+   "type": "Work",
+   "aliases": [
+    "두려움과 떨림",
+    "Fear and Trembling"
+   ],
+   "author": "키르케고르"
+  },
+  "『반복(키르케고르)』": {
+   "type": "Work",
+   "aliases": [
+    "반복(키르케고르)",
+    "Gjentagelsen"
+   ],
+   "author": "키르케고르"
+  },
+  "『그 단독자』": {
+   "type": "Work",
+   "aliases": [
+    "그 단독자",
+    "That Single Individual"
+   ],
+   "author": "키르케고르"
+  },
+  "『키르케고르의 일기』": {
+   "type": "Work",
+   "aliases": [
+    "키르케고르의 일기",
+    "Kierkegaard's journal"
+   ],
+   "author": "키르케고르"
+  },
+  "『죽음에 이르는 병』": {
+   "type": "Work",
+   "aliases": [
+    "죽음에 이르는 병",
+    "The Sickness unto Death"
+   ],
+   "author": "키르케고르"
+  },
+  "『존재와 시간』": {
+   "type": "Work",
+   "aliases": [
+    "존재와 시간",
+    "Being and Time"
+   ],
+   "author": "하이데거"
+  },
+  "『숲길』": {
+   "type": "Work",
+   "aliases": [
+    "숲길",
+    "Holzwege",
+    "Off the Beaten Track"
+   ],
+   "author": "하이데거"
+  },
+  "『헤겔에서 니체로』": {
+   "type": "Work",
+   "aliases": [
+    "헤겔에서 니체로",
+    "From Hegel to Nietzsche"
+   ],
+   "author": "뢰비트"
+  },
+  "『역사의 의미』": {
+   "type": "Work",
+   "aliases": [
+    "역사의 의미",
+    "Meaning in History"
+   ],
+   "author": "뢰비트"
+  },
+  "『잠언과 성찰』": {
+   "type": "Work",
+   "aliases": [
+    "잠언과 성찰",
+    "Maxims and Reflections"
+   ],
+   "author": "괴테"
+  },
+  "『시와 진실』": {
+   "type": "Work",
+   "aliases": [
+    "시와 진실",
+    "Poetry and Truth"
+   ],
+   "author": "괴테"
+  },
+  "『변화 속의 지속(시)』": {
+   "type": "Work",
+   "aliases": [
+    "변화 속의 지속(시)",
+    "Permanence in Change",
+    "Dauer im Wechsel"
+   ],
+   "author": "괴테"
+  },
+  "『법철학 강요』": {
+   "type": "Work",
+   "aliases": [
+    "법철학 강요",
+    "Elements of the Philosophy of Right"
+   ],
+   "author": "헤겔"
+  },
+  "『헤라클레이토스 단편』": {
+   "type": "Work",
+   "aliases": [
+    "헤라클레이토스 단편",
+    "Heraclitus, fragment"
+   ],
+   "author": "헤라클레이토스"
+  },
+  "『논어』": {
+   "type": "Work",
+   "aliases": [
+    "논어",
+    "Analects"
+   ],
+   "author": "공자"
+  },
+  "『맹자(책)』": {
+   "type": "Work",
+   "aliases": [
+    "맹자(책)",
+    "*Mencius*"
+   ],
+   "author": "맹자"
+  },
+  "『중용』": {
+   "type": "Work",
+   "aliases": [
+    "중용",
+    "Doctrine of the Mean"
+   ],
+   "author": "유교 전통"
+  },
+  "『여씨춘추』": {
+   "type": "Work",
+   "aliases": [
+    "여씨춘추",
+    "Lüshi chunqiu"
+   ],
+   "author": "여불위"
+  },
+  "『시경』": {
+   "type": "Work",
+   "aliases": [
+    "시경",
+    "Book of Songs"
+   ],
+   "author": "유교 전통"
+  },
+  "『노자(책)』": {
+   "type": "Work",
+   "aliases": [
+    "노자(책)",
+    "*Laozi*"
+   ],
+   "author": "노자"
+  },
+  "『되찾은 시간』": {
+   "type": "Work",
+   "aliases": [
+    "되찾은 시간",
+    "Time Regained"
+   ],
+   "author": "프루스트"
+  },
+  "『호모 루덴스』": {
+   "type": "Work",
+   "aliases": [
+    "호모 루덴스",
+    "Homo Ludens"
+   ],
+   "author": "하위징아"
+  },
+  "『마음의 아이들』": {
+   "type": "Work",
+   "aliases": [
+    "마음의 아이들",
+    "Mind Children"
+   ],
+   "author": "모라벡"
+  },
+  "『생각에 관한 생각』": {
+   "type": "Work",
+   "aliases": [
+    "생각에 관한 생각",
+    "Thinking, Fast and Slow"
+   ],
+   "author": "카너먼"
+  },
+  "『열린 사회와 그 적들』": {
+   "type": "Work",
+   "aliases": [
+    "열린 사회와 그 적들",
+    "The Open Society and Its Enemies"
+   ],
+   "author": "포퍼"
+  },
+  "『과학자의 반란』": {
+   "type": "Work",
+   "aliases": [
+    "과학자의 반란",
+    "A Scientist Rebels"
+   ],
+   "author": "위너"
+  },
+  "『성찰』": {
+   "type": "Work",
+   "aliases": [
+    "성찰",
+    "Meditations",
+    "Principles of Philosophy"
+   ],
+   "author": "데카르트"
+  },
+  "『부의 복음』": {
+   "type": "Work",
+   "aliases": [
+    "부의 복음",
+    "The Gospel of Wealth"
+   ],
+   "author": "카네기"
+  },
+  "『소크라테스의 변론』": {
+   "type": "Work",
+   "aliases": [
+    "소크라테스의 변론",
+    "Apology"
+   ],
+   "author": "플라톤"
+  },
+  "『현명한 투자자』": {
+   "type": "Work",
+   "aliases": [
+    "현명한 투자자",
+    "The Intelligent Investor"
+   ],
+   "author": "그레이엄"
+  },
+  "『스노볼』": {
+   "type": "Work",
+   "aliases": [
+    "스노볼",
+    "The Snowball"
+   ],
+   "author": "슈뢰더"
+  },
+  "『돈의 심리학』": {
+   "type": "Work",
+   "aliases": [
+    "돈의 심리학",
+    "The Psychology of Money"
+   ],
+   "author": "하우절"
+  },
+  "『인간 오판의 심리학』": {
+   "type": "Work",
+   "aliases": [
+    "인간 오판의 심리학",
+    "The Psychology of Human Misjudgment"
+   ],
+   "author": "멍거"
+  },
+  "『버크셔 주주 서한』": {
+   "type": "Work",
+   "aliases": [
+    "버크셔 주주 서한",
+    "주주서한",
+    "letter to shareholders",
+    "letter to Berkshire Hathaway shareholders"
+   ],
+   "author": "버핏"
+  },
+  "『주주 안내서』": {
+   "type": "Work",
+   "aliases": [
+    "주주 안내서",
+    "Owner's Manual"
+   ],
+   "author": "버핏"
+  },
+  "『버핏의 인터뷰와 연설』": {
+   "type": "Work",
+   "aliases": [
+    "버핏의 인터뷰와 연설",
+    "CNBC interview",
+    "testimony"
+   ],
+   "author": "버핏"
+  },
+  "『버핏의 말(출처 미확인)』": {
+   "type": "Work",
+   "aliases": [
+    "버핏의 말(출처 미확인)",
+    "널리 인용되는 말",
+    "widely quoted"
+   ],
+   "author": "버핏"
+  },
+  "지속": {
+   "type": "Concept",
+   "aliases": [
+    "duration",
+    "durée",
+    "시간"
+   ]
+  },
+  "지연": {
+   "type": "Concept",
+   "aliases": [
+    "delay",
+    "불확정성의 지대",
+    "zone of indetermination"
+   ]
+  },
+  "긴장과 이완": {
+   "type": "Concept",
+   "aliases": [
+    "degree of tension",
+    "긴장의 정도",
+    "연장"
+   ]
+  },
+  "순수 기억": {
+   "type": "Concept",
+   "aliases": [
+    "pure memory"
+   ]
+  },
+  "습관 기억": {
+   "type": "Concept",
+   "aliases": [
+    "habit memory"
+   ]
+  },
+  "기억의 원뿔": {
+   "type": "Concept",
+   "aliases": [
+    "cone",
+    "원뿔"
+   ]
+  },
+  "생명의 약동": {
+   "type": "Concept",
+   "aliases": [
+    "vital impetus",
+    "élan vital",
+    "엘랑 비탈"
+   ]
+  },
+  "직관": {
+   "type": "Concept",
+   "aliases": [
+    "intuition"
+   ]
+  },
+  "닫힌 사회": {
+   "type": "Concept",
+   "aliases": [
+    "closed society",
+    "closed morality",
+    "닫힌 도덕"
+   ]
+  },
+  "열린 사회": {
+   "type": "Concept",
+   "aliases": [
+    "open society",
+    "open morality",
+    "열린 도덕"
+   ]
+  },
+  "역동적 종교": {
+   "type": "Concept",
+   "aliases": [
+    "dynamic religion",
+    "source of the impetus"
+   ]
+  },
+  "영혼의 보충": {
+   "type": "Concept",
+   "aliases": [
+    "supplement of soul",
+    "mechanical calls for",
+    "기계는 신비를 요청한다"
+   ]
+  },
+  "기쁨과 쾌락": {
+   "type": "Concept",
+   "aliases": [
+    "pleasure from joy",
+    "joy of creation",
+    "창조의 기쁨"
+   ]
+  },
+  "호모 파베르": {
+   "type": "Concept",
+   "aliases": [
+    "Homo faber"
+   ]
+  },
+  "웃음의 원리": {
+   "type": "Concept",
+   "aliases": [
+    "mechanical encrusted"
+   ]
+  },
+  "다양체": {
+   "type": "Concept",
+   "aliases": [
+    "multiplicity"
+   ]
+  },
+  "잠재적인 것": {
+   "type": "Concept",
+   "aliases": [
+    "the virtual",
+    "잠재성"
+   ]
+  },
+  "현실화": {
+   "type": "Concept",
+   "aliases": [
+    "actualiz",
+    "the actual",
+    "현실적인 것"
+   ]
+  },
+  "내재성": {
+   "type": "Concept",
+   "aliases": [
+    "immanence",
+    "내재성의 평면"
+   ]
+  },
+  "생성": {
+   "type": "Concept",
+   "aliases": [
+    "becoming",
+    "되기"
+   ]
+  },
+  "반복 속의 차이": {
+   "type": "Concept",
+   "aliases": [
+    "difference and repetition",
+    "차이의 회귀",
+    "what returns is not the same"
+   ]
+  },
+  "리좀": {
+   "type": "Concept",
+   "aliases": [
+    "rhizome"
+   ]
+  },
+  "존재의 일의성": {
+   "type": "Concept",
+   "aliases": [
+    "univocity",
+    "일의성"
+   ]
+  },
+  "주사위 던지기": {
+   "type": "Concept",
+   "aliases": [
+    "throw of the dice",
+    "주사위"
+   ]
+  },
+  "일어난 일에 걸맞은 사람": {
+   "type": "Concept",
+   "aliases": [
+    "unworthy of what happens",
+    "사건의 윤리"
+   ]
+  },
+  "기호로서의 배움": {
+   "type": "Concept",
+   "aliases": [
+    "interpret signs",
+    "기호"
+   ]
+  },
+  "함께 하며 배우기": {
+   "type": "Concept",
+   "aliases": [
+    "do it with me",
+    "수영"
+   ]
+  },
+  "방법으로서의 직관": {
+   "type": "Concept",
+   "aliases": [
+    "intuition as method",
+    "three rules of intuition"
+   ]
+  },
+  "생산하는 욕망": {
+   "type": "Concept",
+   "aliases": [
+    "desire as lack",
+    "desire isn't a lack",
+    "욕망"
+   ]
+  },
+  "탈주선": {
+   "type": "Concept",
+   "aliases": [
+    "line of flight",
+    "lines of flight"
+   ]
+  },
+  "코나투스": {
+   "type": "Concept",
+   "aliases": [
+    "conatus"
+   ]
+  },
+  "희망과 공포": {
+   "type": "Concept",
+   "aliases": [
+    "hope and fear",
+    "metus",
+    "공포",
+    "희망"
+   ]
+  },
+  "적합한 인식": {
+   "type": "Concept",
+   "aliases": [
+    "adequate ideas",
+    "적합한 관념",
+    "타당한 관념"
+   ]
+  },
+  "마음의 평정": {
+   "type": "Concept",
+   "aliases": [
+    "acquiescentia",
+    "peace of mind",
+    "평정"
+   ]
+  },
+  "신 즉 자연": {
+   "type": "Concept",
+   "aliases": [
+    "God, or Nature",
+    "Deus, seu Natura",
+    "신 또는 자연"
+   ]
+  },
+  "능산적 자연": {
+   "type": "Concept",
+   "aliases": [
+    "natura naturans",
+    "소산적 자연"
+   ]
+  },
+  "욕망은 인간의 본질": {
+   "type": "Concept",
+   "aliases": [
+    "very essence of man",
+    "cupiditas"
+   ]
+  },
+  "마음의 동요": {
+   "type": "Concept",
+   "aliases": [
+    "fluctuatio animi",
+    "vacillation",
+    "망설임"
+   ]
+  },
+  "굳건함": {
+   "type": "Concept",
+   "aliases": [
+    "fortitudo",
+    "fortitude",
+    "tenacity"
+   ]
+  },
+  "겸손은 덕이 아니다": {
+   "type": "Concept",
+   "aliases": [
+    "humility",
+    "humilitas"
+   ]
+  },
+  "후회는 덕이 아니다": {
+   "type": "Concept",
+   "aliases": [
+    "repentance",
+    "후회"
+   ]
+  },
+  "세 가지 인식": {
+   "type": "Concept",
+   "aliases": [
+    "three kinds of knowledge",
+    "scientia intuitiva",
+    "직관지"
+   ]
+  },
+  "안도": {
+   "type": "Concept",
+   "aliases": [
+    "securitas",
+    "확신"
+   ]
+  },
+  "조심하라(카우테)": {
+   "type": "Concept",
+   "aliases": [
+    "caute",
+    "카우테"
+   ]
+  },
+  "함께 누리는 선": {
+   "type": "Concept",
+   "aliases": [
+    "common to all",
+    "good he wishes for himself",
+    "공동선"
+   ]
+  },
+  "다중의 힘": {
+   "type": "Concept",
+   "aliases": [
+    "multitudo",
+    "power of the multitude",
+    "다중"
+   ]
+  },
+  "사람에게 가장 이로운 것은 사람": {
+   "type": "Concept",
+   "aliases": [
+    "more useful to a human being"
+   ]
+  },
+  "위험을 피하는 덕": {
+   "type": "Concept",
+   "aliases": [
+    "avoiding danger"
+   ]
+  },
+  "질투": {
+   "type": "Concept",
+   "aliases": [
+    "envy",
+    "시기심"
+   ]
+  },
+  "필연을 이해하는 자유": {
+   "type": "Concept",
+   "aliases": [
+    "understanding it",
+    "자유"
+   ]
+  },
+  "생생": {
+   "type": "Concept",
+   "aliases": [
+    "生生",
+    "ceaseless generation",
+    "생생지위역"
+   ]
+  },
+  "되돌아옴": {
+   "type": "Concept",
+   "aliases": [
+    "无往不復",
+    "no going without a return",
+    "순환",
+    "무왕불복"
+   ]
+  },
+  "궁하면 변한다": {
+   "type": "Concept",
+   "aliases": [
+    "窮則變",
+    "物極必反",
+    "물극필반"
+   ]
+  },
+  "잠룡과 항룡": {
+   "type": "Concept",
+   "aliases": [
+    "潛龍勿用",
+    "亢龍有悔",
+    "잠룡",
+    "항룡"
+   ]
+  },
+  "머리 없는 용들": {
+   "type": "Concept",
+   "aliases": [
+    "見群龍无首",
+    "dragons with no leader"
+   ]
+  },
+  "뛰거나 못에 머물거나": {
+   "type": "Concept",
+   "aliases": [
+    "或躍在淵"
+   ]
+  },
+  "서리를 밟으면 얼음이 온다": {
+   "type": "Concept",
+   "aliases": [
+    "履霜堅冰至",
+    "frost",
+    "서리"
+   ]
+  },
+  "두터운 덕으로 실음": {
+   "type": "Concept",
+   "aliases": [
+    "厚德載物",
+    "후덕재물"
+   ]
+  },
+  "기다림": {
+   "type": "Concept",
+   "aliases": [
+    "Waiting",
+    "수괘의 기다림",
+    "인내"
+   ]
+  },
+  "시작을 꾀함": {
+   "type": "Concept",
+   "aliases": [
+    "作事謀始",
+    "작사모시"
+   ]
+  },
+  "짙은 구름": {
+   "type": "Concept",
+   "aliases": [
+    "密雲不雨",
+    "dense clouds",
+    "밀운불우"
+   ]
+  },
+  "호랑이 꼬리 밟기": {
+   "type": "Concept",
+   "aliases": [
+    "履虎尾",
+    "tiger's tail",
+    "호랑이 꼬리"
+   ]
+  },
+  "뽕나무에 매기": {
+   "type": "Concept",
+   "aliases": [
+    "繫于苞桑",
+    "mulberry"
+   ]
+  },
+  "들에서 함께함": {
+   "type": "Concept",
+   "aliases": [
+    "同人于野",
+    "in the open field"
+   ]
+  },
+  "두 사람의 한마음": {
+   "type": "Concept",
+   "aliases": [
+    "二人同心",
+    "금란지교"
+   ]
+  },
+  "겸손": {
+   "type": "Concept",
+   "aliases": [
+    "謙",
+    "modesty",
+    "겸괘의 겸손"
+   ]
+  },
+  "기미를 봄": {
+   "type": "Concept",
+   "aliases": [
+    "知幾",
+    "first sign",
+    "기미"
+   ]
+  },
+  "때를 따름": {
+   "type": "Concept",
+   "aliases": [
+    "隨時",
+    "following the time"
+   ]
+  },
+  "아버지의 일을 너그럽게 함": {
+   "type": "Concept",
+   "aliases": [
+    "裕父之蠱",
+    "lenient with the father"
+   ]
+  },
+  "내 삶을 돌아봄": {
+   "type": "Concept",
+   "aliases": [
+    "觀我生",
+    "contemplating my own life"
+   ]
+  },
+  "꾸밈없는 꾸밈": {
+   "type": "Concept",
+   "aliases": [
+    "白賁",
+    "white adornment",
+    "백비"
+   ]
+  },
+  "작은 잘못의 누적": {
+   "type": "Concept",
+   "aliases": [
+    "小惡",
+    "small wrong"
+   ]
+  },
+  "깨물어 끊음": {
+   "type": "Concept",
+   "aliases": [
+    "噬嗑",
+    "bites through",
+    "서합"
+   ]
+  },
+  "먹히지 않은 열매": {
+   "type": "Concept",
+   "aliases": [
+    "碩果不食",
+    "great fruit",
+    "석과불식"
+   ]
+  },
+  "멀리 가기 전에 돌아옴": {
+   "type": "Concept",
+   "aliases": [
+    "不遠復",
+    "returning before going far"
+   ]
+  },
+  "천지의 마음": {
+   "type": "Concept",
+   "aliases": [
+    "天地之心",
+    "heart of heaven and earth"
+   ]
+  },
+  "거듭 돌아옴": {
+   "type": "Concept",
+   "aliases": [
+    "頻復",
+    "returning again and again",
+    "빈복"
+   ]
+  },
+  "잘못 없는 재앙": {
+   "type": "Concept",
+   "aliases": [
+    "无妄之災",
+    "calamity without fault",
+    "勿藥有喜"
+   ]
+  },
+  "크게 쌓음": {
+   "type": "Concept",
+   "aliases": [
+    "多識前言往行",
+    "great accumulation"
+   ]
+  },
+  "신령한 거북": {
+   "type": "Concept",
+   "aliases": [
+    "靈龜",
+    "magic tortoise"
+   ]
+  },
+  "홀로 서도 두렵지 않음": {
+   "type": "Concept",
+   "aliases": [
+    "獨立不懼",
+    "alone without fear",
+    "독립불구"
+   ]
+  },
+  "믿음을 잃지 않는 물": {
+   "type": "Concept",
+   "aliases": [
+    "不失其信",
+    "water flows on"
+   ]
+  },
+  "밝음을 이음": {
+   "type": "Concept",
+   "aliases": [
+    "繼明",
+    "continuing the brightness"
+   ]
+  },
+  "질그릇을 두드리는 노래": {
+   "type": "Concept",
+   "aliases": [
+    "鼓缶而歌",
+    "beat the earthen pot"
+   ]
+  },
+  "믿음(信)": {
+   "type": "Concept",
+   "aliases": [
+    "信",
+    "孚",
+    "신뢰",
+    "trust ("
+   ]
+  },
+  "끝나지 않는 끝": {
+   "type": "Concept",
+   "aliases": [
+    "未濟",
+    "미제",
+    "Wei Ji"
+   ]
+  },
+  "방향을 바꾸지 않음": {
+   "type": "Concept",
+   "aliases": [
+    "立不易方",
+    "does not change course"
+   ]
+  },
+  "스스로 굳세어짐": {
+   "type": "Concept",
+   "aliases": [
+    "自强不息",
+    "자강불식"
+   ]
+  },
+  "하늘은 높고 땅은 낮다": {
+   "type": "Concept",
+   "aliases": [
+    "天尊地卑",
+    "천존지비"
+   ]
+  },
+  "易의 세 뜻": {
+   "type": "Concept",
+   "aliases": [
+    "變易",
+    "不易",
+    "three meanings"
+   ]
+  },
+  "휘어진 들보": {
+   "type": "Concept",
+   "aliases": [
+    "棟橈",
+    "ridgepole sags"
+   ]
+  },
+  "쉽고 간단함": {
+   "type": "Concept",
+   "aliases": [
+    "易則易知",
+    "what is simple is easy"
+   ]
+  },
+  "나비의 꿈": {
+   "type": "Concept",
+   "aliases": [
+    "butterfly",
+    "호접지몽",
+    "物化",
+    "물화"
+   ]
+  },
+  "포정해우": {
+   "type": "Concept",
+   "aliases": [
+    "Cook Ding",
+    "庖丁",
+    "포정",
+    "소 잡는"
+   ]
+  },
+  "만물제동": {
+   "type": "Concept",
+   "aliases": [
+    "萬物齊同",
+    "equality of all things"
+   ]
+  },
+  "쓸모없음의 쓸모": {
+   "type": "Concept",
+   "aliases": [
+    "無用之用",
+    "usefulness of the useless"
+   ]
+  },
+  "말을 잊음": {
+   "type": "Concept",
+   "aliases": [
+    "得意而忘言",
+    "forget the words",
+    "득의망언"
+   ]
+  },
+  "깊은 물과 큰 배": {
+   "type": "Concept",
+   "aliases": [
+    "水之積也不厚",
+    "float a great ship"
+   ]
+  },
+  "논쟁은 옳고 그름을 못 가린다": {
+   "type": "Concept",
+   "aliases": [
+    "argument doesn't settle"
+   ]
+  },
+  "물고기의 즐거움": {
+   "type": "Concept",
+   "aliases": [
+    "知魚之樂",
+    "fish seen from",
+    "fish are happy"
+   ]
+  },
+  "영인과 장석": {
+   "type": "Concept",
+   "aliases": [
+    "man from Ying",
+    "Carpenter Shi",
+    "郢人"
+   ]
+  },
+  "호랑이 사육사": {
+   "type": "Concept",
+   "aliases": [
+    "호랑이",
+    "tiger keeper",
+    "praying mantis",
+    "당랑거철"
+   ]
+  },
+  "뱁새의 한 가지": {
+   "type": "Concept",
+   "aliases": [
+    "wren",
+    "鷦鷯"
+   ]
+  },
+  "거울 같은 마음": {
+   "type": "Concept",
+   "aliases": [
+    "用心若鏡",
+    "like a mirror"
+   ]
+  },
+  "물처럼 담담한 사귐": {
+   "type": "Concept",
+   "aliases": [
+    "淡若水",
+    "plain as water"
+   ]
+  },
+  "소박함으로 돌아감": {
+   "type": "Concept",
+   "aliases": [
+    "復歸於朴",
+    "return to simplicity"
+   ]
+  },
+  "동이를 두드린 장자": {
+   "type": "Concept",
+   "aliases": [
+    "鼓盆而歌",
+    "drumming on a pot"
+   ]
+  },
+  "주어진 것을 편히 여김": {
+   "type": "Concept",
+   "aliases": [
+    "安命",
+    "안명",
+    "acceptance of one's lot"
+   ]
+  },
+  "소요유": {
+   "type": "Concept",
+   "aliases": [
+    "free and easy wandering",
+    "逍遙遊"
+   ]
+  },
+  "자율": {
+   "type": "Concept",
+   "aliases": [
+    "autonomy",
+    "타율"
+   ]
+  },
+  "정언명령": {
+   "type": "Concept",
+   "aliases": [
+    "categorical imperative",
+    "의무"
+   ]
+  },
+  "영원회귀": {
+   "type": "Concept",
+   "aliases": [
+    "eternal return",
+    "eternal recurrence"
+   ]
+  },
+  "아모르 파티": {
+   "type": "Concept",
+   "aliases": [
+    "amor fati",
+    "운명애"
+   ]
+  },
+  "도약": {
+   "type": "Concept",
+   "aliases": [
+    "the leap",
+    "a leap"
+   ]
+  },
+  "단독자": {
+   "type": "Concept",
+   "aliases": [
+    "single individual",
+    "군중은 비진리"
+   ]
+  },
+  "신앙": {
+   "type": "Concept",
+   "aliases": [
+    "faith begins",
+    "trembling before"
+   ]
+  },
+  "믿음의 기사": {
+   "type": "Concept",
+   "aliases": [
+    "knight of faith",
+    "tax collector"
+   ]
+  },
+  "이성과 현실의 화해": {
+   "type": "Concept",
+   "aliases": [
+    "reconciled reason",
+    "What is rational is actual"
+   ]
+  },
+  "진보라는 믿음 비판": {
+   "type": "Concept",
+   "aliases": [
+    "myth of progress",
+    "march of progress"
+   ]
+  },
+  "변화 속의 지속": {
+   "type": "Concept",
+   "aliases": [
+    "Permanence in Change",
+    "permanence in change"
+   ]
+  },
+  "죽음을 향한 존재": {
+   "type": "Concept",
+   "aliases": [
+    "beings-toward-death",
+    "being toward death",
+    "죽음"
+   ]
+  },
+  "세인": {
+   "type": "Concept",
+   "aliases": [
+    "das Man",
+    "the they"
+   ]
+  },
+  "내맡김": {
+   "type": "Concept",
+   "aliases": [
+    "Gelassenheit",
+    "releasement"
+   ]
+  },
+  "같은 강 다른 물": {
+   "type": "Concept",
+   "aliases": [
+    "same river"
+   ]
+  },
+  "놀이하는 아이": {
+   "type": "Concept",
+   "aliases": [
+    "child at play"
+   ]
+  },
+  "웅덩이를 채우고 나아감": {
+   "type": "Concept",
+   "aliases": [
+    "filled the hollows",
+    "盈科",
+    "filling the hollows"
+   ]
+  },
+  "모르는 것을 안다고 하지 않음": {
+   "type": "Concept",
+   "aliases": [
+    "知之爲知之",
+    "what you do not know"
+   ]
+  },
+  "바람과 풀": {
+   "type": "Concept",
+   "aliases": [
+    "君子之德風",
+    "wind blows over the grass"
+   ]
+  },
+  "놀이하는 인간": {
+   "type": "Concept",
+   "aliases": [
+    "man the player"
+   ]
+  },
+  "시스템 1과 2": {
+   "type": "Concept",
+   "aliases": [
+    "System 1"
+   ]
+  },
+  "정신과 물질의 이원론": {
+   "type": "Concept",
+   "aliases": [
+    "res extensa",
+    "extended thing"
+   ]
+  },
+  "공과 무아": {
+   "type": "Concept",
+   "aliases": [
+    "no-self",
+    "無我",
+    "緣起"
+   ]
+  },
+  "안전마진": {
+   "type": "Concept",
+   "aliases": [
+    "margin of safety"
+   ]
+  },
+  "미스터 마켓": {
+   "type": "Concept",
+   "aliases": [
+    "Mr. Market"
+   ]
+  },
+  "투표 기계와 저울": {
+   "type": "Concept",
+   "aliases": [
+    "voting machine",
+    "weighing machine"
+   ]
+  },
+  "내재가치": {
+   "type": "Concept",
+   "aliases": [
+    "intrinsic value"
+   ]
+  },
+  "능력의 범위": {
+   "type": "Concept",
+   "aliases": [
+    "circle of competence"
+   ]
+  },
+  "해자": {
+   "type": "Concept",
+   "aliases": [
+    "moat"
+   ]
+  },
+  "복리의 눈덩이": {
+   "type": "Concept",
+   "aliases": [
+    "snowball",
+    "compounding",
+    "복리",
+    "눈덩이"
+   ]
+  },
+  "아무것도 하지 않기": {
+   "type": "Concept",
+   "aliases": [
+    "doing nothing",
+    "inactivity"
+   ]
+  },
+  "남들이 탐욕스러울 때 두려워하기": {
+   "type": "Concept",
+   "aliases": [
+    "others are greedy",
+    "역발상"
+   ]
+  },
+  "평판": {
+   "type": "Concept",
+   "aliases": [
+    "reputation"
+   ]
+  },
+  "너그러운 시간의 아버지": {
+   "type": "Concept",
+   "aliases": [
+    "Father Time",
+    "시간의 아버지"
+   ]
+  },
+  "탭댄스": {
+   "type": "Case",
+   "aliases": [
+    "tap dance",
+    "tap-dance",
+    "tap-dancing"
+   ]
+  },
+  "1969년 투자조합 해산": {
+   "type": "Case",
+   "aliases": [
+    "wind up the partnerships",
+    "wound up the partnerships",
+    "dissolved your partnership",
+    "투자조합 해산"
+   ]
+  },
+  "1951년 가이코의 토요일": {
+   "type": "Case",
+   "aliases": [
+    "GEICO",
+    "가이코"
+   ]
+  },
+  "아메리칸 익스프레스 투자": {
+   "type": "Case",
+   "aliases": [
+    "American Express",
+    "아멕스"
+   ]
+  },
+  "코카콜라 투자": {
+   "type": "Case",
+   "aliases": [
+    "Coca-Cola",
+    "코카콜라"
+   ]
+  },
+  "애플 투자": {
+   "type": "Case",
+   "aliases": [
+    "Apple",
+    "애플"
+   ]
+  },
+  "보험 플로트": {
+   "type": "Case",
+   "aliases": [
+    "float",
+    "플로트"
+   ]
+  },
+  "파생상품 경고": {
+   "type": "Case",
+   "aliases": [
+    "derivatives",
+    "파생상품"
+   ]
+  },
+  "네브래스카 퍼니처 마트": {
+   "type": "Case",
+   "aliases": [
+    "Nebraska Furniture Mart",
+    "Blumkin",
+    "블럼킨"
+   ]
+  },
+  "살로몬 사태": {
+   "type": "Case",
+   "aliases": [
+    "Salomon",
+    "살로몬"
+   ]
+  },
+  "덱스터 슈즈": {
+   "type": "Case",
+   "aliases": [
+    "Dexter",
+    "덱스터"
+   ]
+  },
+  "섬유 공장 20년": {
+   "type": "Case",
+   "aliases": [
+    "textile",
+    "섬유 공장"
+   ]
+  },
+  "닷컴 거품을 비켜 간 1999년": {
+   "type": "Case",
+   "aliases": [
+    "What's Wrong, Warren",
+    "dot-com",
+    "닷컴",
+    "기술주",
+    "배런스"
+   ]
+  },
+  "2008년 금융위기 투자": {
+   "type": "Case",
+   "aliases": [
+    "Goldman Sachs",
+    "골드만삭스",
+    "금융위기"
+   ]
+  },
+  "1974년 폭락장": {
+   "type": "Case",
+   "aliases": [
+    "In 1974",
+    "1974년"
+   ]
+  },
+  "현금 쌓아 두기": {
+   "type": "Case",
+   "aliases": [
+    "pile of cash",
+    "elephant gun",
+    "hoard",
+    "현금"
+   ]
+  },
+  "항공주 매매": {
+   "type": "Case",
+   "aliases": [
+    "airline",
+    "USAir",
+    "항공주"
+   ]
+  },
+  "신문 사업의 쇠퇴": {
+   "type": "Case",
+   "aliases": [
+    "newspapers",
+    "신문 사업"
+   ]
+  },
+  "꽁초에서 훌륭한 기업으로": {
+   "type": "Case",
+   "aliases": [
+    "cigar butt",
+    "cigar-butt",
+    "꽁초"
+   ]
+  },
+  "자회사에 맡기기": {
+   "type": "Case",
+   "aliases": [
+    "abdication",
+    "subsidiary managers",
+    "위임"
+   ]
+  },
+  "주주 서한 쓰기": {
+   "type": "Case",
+   "aliases": [
+    "shareholder letters",
+    "쉬운 말"
+   ]
+  },
+  "버크셔 주주총회": {
+   "type": "Case",
+   "aliases": [
+    "Woodstock",
+    "annual meeting",
+    "주주총회"
+   ]
+  },
+  "멍거와의 우정": {
+   "type": "Case",
+   "aliases": [
+    "friendship with Charlie Munger",
+    "Munger went on ahead",
+    "멍거"
+   ]
+  },
+  "회계의 바퀴벌레": {
+   "type": "Case",
+   "aliases": [
+    "cockroach",
+    "바퀴벌레",
+    "회계 부정"
+   ]
+  },
+  "주주를 동업자로": {
+   "type": "Case",
+   "aliases": [
+    "owner-partners",
+    "as your partners",
+    "동업자"
+   ]
+  },
+  "월가의 달콤한 제안": {
+   "type": "Case",
+   "aliases": [
+    "sweet offers",
+    "달콤한 제안"
+   ]
+  },
+  "이미 넉넉한 돈": {
+   "type": "Case",
+   "aliases": [
+    "more money than",
+    "돈이 많"
+   ]
+  },
+  "LTCM 붕괴": {
+   "type": "Case",
+   "aliases": [
+    "LTCM"
+   ]
+  },
+  "에이블 승계": {
+   "type": "Case",
+   "aliases": [
+    "Greg Abel",
+    "승계"
+   ]
+  },
+  "하루 500쪽 읽기": {
+   "type": "Case",
+   "aliases": [
+    "500 pages",
+    "독서"
+   ]
+  },
+  "99퍼센트 기부": {
+   "type": "Case",
+   "aliases": [
+    "99%",
+    "99 percent",
+    "기부"
+   ]
+  },
+  "사람을 믿은 아픔": {
+   "type": "Case",
+   "aliases": [
+    "Trusting people",
+    "trusting people",
+    "사람을 믿은"
+   ]
+  },
+  "연봉 10만 달러": {
+   "type": "Case",
+   "aliases": [
+    "salary"
+   ]
+  },
+  "맥도날드 아침": {
+   "type": "Case",
+   "aliases": [
+    "McDonald's",
+    "맥도날드"
+   ]
+  },
+  "교사로 기억되기": {
+   "type": "Case",
+   "aliases": [
+    "remembered as a teacher",
+    "tombstone",
+    "교사"
+   ]
+  },
+  "1. 건괘(乾)": {
+   "type": "Hexagram",
+   "aliases": [
+    "건괘(乾)",
+    "1번째 괘",
+    "Hexagram 1,",
+    "건괘"
+   ]
+  },
+  "2. 곤괘(坤)": {
+   "type": "Hexagram",
+   "aliases": [
+    "곤괘(坤)",
+    "2번째 괘",
+    "Hexagram 2,",
+    "곤괘"
+   ]
+  },
+  "3. 둔괘(屯)": {
+   "type": "Hexagram",
+   "aliases": [
+    "둔괘(屯)",
+    "3번째 괘",
+    "Hexagram 3,",
+    "둔괘"
+   ]
+  },
+  "4. 몽괘(蒙)": {
+   "type": "Hexagram",
+   "aliases": [
+    "몽괘(蒙)",
+    "4번째 괘",
+    "Hexagram 4,",
+    "몽괘"
+   ]
+  },
+  "5. 수괘(需)": {
+   "type": "Hexagram",
+   "aliases": [
+    "수괘(需)",
+    "5번째 괘",
+    "Hexagram 5,"
+   ]
+  },
+  "6. 송괘(訟)": {
+   "type": "Hexagram",
+   "aliases": [
+    "송괘(訟)",
+    "6번째 괘",
+    "Hexagram 6,",
+    "송괘"
+   ]
+  },
+  "7. 사괘(師)": {
+   "type": "Hexagram",
+   "aliases": [
+    "사괘(師)",
+    "7번째 괘",
+    "Hexagram 7,",
+    "사괘"
+   ]
+  },
+  "8. 비괘(比)": {
+   "type": "Hexagram",
+   "aliases": [
+    "비괘(比)",
+    "8번째 괘",
+    "Hexagram 8,"
+   ]
+  },
+  "9. 소축괘(小畜)": {
+   "type": "Hexagram",
+   "aliases": [
+    "소축괘(小畜)",
+    "9번째 괘",
+    "Hexagram 9,",
+    "소축괘"
+   ]
+  },
+  "10. 리괘(履)": {
+   "type": "Hexagram",
+   "aliases": [
+    "리괘(履)",
+    "10번째 괘",
+    "Hexagram 10,"
+   ]
+  },
+  "11. 태괘(泰)": {
+   "type": "Hexagram",
+   "aliases": [
+    "태괘(泰)",
+    "11번째 괘",
+    "Hexagram 11,",
+    "태괘"
+   ]
+  },
+  "12. 비괘(否)": {
+   "type": "Hexagram",
+   "aliases": [
+    "비괘(否)",
+    "12번째 괘",
+    "Hexagram 12,"
+   ]
+  },
+  "13. 동인괘(同人)": {
+   "type": "Hexagram",
+   "aliases": [
+    "동인괘(同人)",
+    "13번째 괘",
+    "Hexagram 13,",
+    "동인괘"
+   ]
+  },
+  "14. 대유괘(大有)": {
+   "type": "Hexagram",
+   "aliases": [
+    "대유괘(大有)",
+    "14번째 괘",
+    "Hexagram 14,",
+    "대유괘"
+   ]
+  },
+  "15. 겸괘(謙)": {
+   "type": "Hexagram",
+   "aliases": [
+    "겸괘(謙)",
+    "15번째 괘",
+    "Hexagram 15,",
+    "겸괘"
+   ]
+  },
+  "16. 예괘(豫)": {
+   "type": "Hexagram",
+   "aliases": [
+    "예괘(豫)",
+    "16번째 괘",
+    "Hexagram 16,",
+    "예괘"
+   ]
+  },
+  "17. 수괘(隨)": {
+   "type": "Hexagram",
+   "aliases": [
+    "수괘(隨)",
+    "17번째 괘",
+    "Hexagram 17,"
+   ]
+  },
+  "18. 고괘(蠱)": {
+   "type": "Hexagram",
+   "aliases": [
+    "고괘(蠱)",
+    "18번째 괘",
+    "Hexagram 18,",
+    "고괘"
+   ]
+  },
+  "19. 임괘(臨)": {
+   "type": "Hexagram",
+   "aliases": [
+    "임괘(臨)",
+    "19번째 괘",
+    "Hexagram 19,",
+    "임괘"
+   ]
+  },
+  "20. 관괘(觀)": {
+   "type": "Hexagram",
+   "aliases": [
+    "관괘(觀)",
+    "20번째 괘",
+    "Hexagram 20,",
+    "관괘"
+   ]
+  },
+  "21. 서합괘(噬嗑)": {
+   "type": "Hexagram",
+   "aliases": [
+    "서합괘(噬嗑)",
+    "21번째 괘",
+    "Hexagram 21,",
+    "서합괘"
+   ]
+  },
+  "22. 비괘(賁)": {
+   "type": "Hexagram",
+   "aliases": [
+    "비괘(賁)",
+    "22번째 괘",
+    "Hexagram 22,"
+   ]
+  },
+  "23. 박괘(剝)": {
+   "type": "Hexagram",
+   "aliases": [
+    "박괘(剝)",
+    "23번째 괘",
+    "Hexagram 23,",
+    "박괘"
+   ]
+  },
+  "24. 복괘(復)": {
+   "type": "Hexagram",
+   "aliases": [
+    "복괘(復)",
+    "24번째 괘",
+    "Hexagram 24,",
+    "복괘"
+   ]
+  },
+  "25. 무망괘(无妄)": {
+   "type": "Hexagram",
+   "aliases": [
+    "무망괘(无妄)",
+    "25번째 괘",
+    "Hexagram 25,",
+    "무망괘"
+   ]
+  },
+  "26. 대축괘(大畜)": {
+   "type": "Hexagram",
+   "aliases": [
+    "대축괘(大畜)",
+    "26번째 괘",
+    "Hexagram 26,",
+    "대축괘"
+   ]
+  },
+  "27. 이괘(頤)": {
+   "type": "Hexagram",
+   "aliases": [
+    "이괘(頤)",
+    "27번째 괘",
+    "Hexagram 27,",
+    "이괘"
+   ]
+  },
+  "28. 대과괘(大過)": {
+   "type": "Hexagram",
+   "aliases": [
+    "대과괘(大過)",
+    "28번째 괘",
+    "Hexagram 28,",
+    "대과괘"
+   ]
+  },
+  "29. 감괘(坎)": {
+   "type": "Hexagram",
+   "aliases": [
+    "감괘(坎)",
+    "29번째 괘",
+    "Hexagram 29,",
+    "감괘"
+   ]
+  },
+  "30. 리괘(離)": {
+   "type": "Hexagram",
+   "aliases": [
+    "리괘(離)",
+    "30번째 괘",
+    "Hexagram 30,"
+   ]
+  }
+ },
+ "edges": [
+  {
+   "h": "베르그송",
+   "r": "WROTE",
+   "t": "『창조적 진화』"
+  },
+  {
+   "h": "베르그송",
+   "r": "WROTE",
+   "t": "『물질과 기억』"
+  },
+  {
+   "h": "베르그송",
+   "r": "WROTE",
+   "t": "『도덕과 종교의 두 원천』"
+  },
+  {
+   "h": "베르그송",
+   "r": "WROTE",
+   "t": "『웃음』"
+  },
+  {
+   "h": "베르그송",
+   "r": "WROTE",
+   "t": "『의식에 직접 주어진 것들에 관한 시론』"
+  },
+  {
+   "h": "베르그송",
+   "r": "WROTE",
+   "t": "『정신적 에너지』"
+  },
+  {
+   "h": "베르그송",
+   "r": "WROTE",
+   "t": "『사유와 운동』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『베르그송주의』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『차이와 반복』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『니체와 철학』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『의미의 논리』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『프루스트와 기호들』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『스피노자의 철학』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『내재성: 하나의 삶』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『천 개의 고원』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『철학이란 무엇인가』"
+  },
+  {
+   "h": "들뢰즈",
+   "r": "WROTE",
+   "t": "『안티 오이디푸스』"
+  },
+  {
+   "h": "스피노자",
+   "r": "WROTE",
+   "t": "『에티카』"
+  },
+  {
+   "h": "스피노자",
+   "r": "WROTE",
+   "t": "『신학정치론』"
+  },
+  {
+   "h": "스피노자",
+   "r": "WROTE",
+   "t": "『정치론』"
+  },
+  {
+   "h": "주역",
+   "r": "WROTE",
+   "t": "『주역 경문』"
+  },
+  {
+   "h": "주역",
+   "r": "WROTE",
+   "t": "『계사전』"
+  },
+  {
+   "h": "주역",
+   "r": "WROTE",
+   "t": "『서괘전』"
+  },
+  {
+   "h": "주역",
+   "r": "WROTE",
+   "t": "『문언전』"
+  },
+  {
+   "h": "주역",
+   "r": "WROTE",
+   "t": "『설괘전』"
+  },
+  {
+   "h": "장자",
+   "r": "WROTE",
+   "t": "『장자(책)』"
+  },
+  {
+   "h": "칸트",
+   "r": "WROTE",
+   "t": "『판단력 비판』"
+  },
+  {
+   "h": "칸트",
+   "r": "WROTE",
+   "t": "『실천이성 비판』"
+  },
+  {
+   "h": "칸트",
+   "r": "WROTE",
+   "t": "『도덕형이상학 정초』"
+  },
+  {
+   "h": "니체",
+   "r": "WROTE",
+   "t": "『즐거운 학문』"
+  },
+  {
+   "h": "니체",
+   "r": "WROTE",
+   "t": "『이 사람을 보라』"
+  },
+  {
+   "h": "니체",
+   "r": "WROTE",
+   "t": "『그리스 비극 시대의 철학』"
+  },
+  {
+   "h": "키르케고르",
+   "r": "WROTE",
+   "t": "『두려움과 떨림』"
+  },
+  {
+   "h": "키르케고르",
+   "r": "WROTE",
+   "t": "『반복(키르케고르)』"
+  },
+  {
+   "h": "키르케고르",
+   "r": "WROTE",
+   "t": "『그 단독자』"
+  },
+  {
+   "h": "키르케고르",
+   "r": "WROTE",
+   "t": "『키르케고르의 일기』"
+  },
+  {
+   "h": "키르케고르",
+   "r": "WROTE",
+   "t": "『죽음에 이르는 병』"
+  },
+  {
+   "h": "하이데거",
+   "r": "WROTE",
+   "t": "『존재와 시간』"
+  },
+  {
+   "h": "하이데거",
+   "r": "WROTE",
+   "t": "『숲길』"
+  },
+  {
+   "h": "뢰비트",
+   "r": "WROTE",
+   "t": "『헤겔에서 니체로』"
+  },
+  {
+   "h": "뢰비트",
+   "r": "WROTE",
+   "t": "『역사의 의미』"
+  },
+  {
+   "h": "괴테",
+   "r": "WROTE",
+   "t": "『잠언과 성찰』"
+  },
+  {
+   "h": "괴테",
+   "r": "WROTE",
+   "t": "『시와 진실』"
+  },
+  {
+   "h": "괴테",
+   "r": "WROTE",
+   "t": "『변화 속의 지속(시)』"
+  },
+  {
+   "h": "헤겔",
+   "r": "WROTE",
+   "t": "『법철학 강요』"
+  },
+  {
+   "h": "헤라클레이토스",
+   "r": "WROTE",
+   "t": "『헤라클레이토스 단편』"
+  },
+  {
+   "h": "공자",
+   "r": "WROTE",
+   "t": "『논어』"
+  },
+  {
+   "h": "맹자",
+   "r": "WROTE",
+   "t": "『맹자(책)』"
+  },
+  {
+   "h": "유교 전통",
+   "r": "WROTE",
+   "t": "『중용』"
+  },
+  {
+   "h": "여불위",
+   "r": "WROTE",
+   "t": "『여씨춘추』"
+  },
+  {
+   "h": "유교 전통",
+   "r": "WROTE",
+   "t": "『시경』"
+  },
+  {
+   "h": "노자",
+   "r": "WROTE",
+   "t": "『노자(책)』"
+  },
+  {
+   "h": "프루스트",
+   "r": "WROTE",
+   "t": "『되찾은 시간』"
+  },
+  {
+   "h": "하위징아",
+   "r": "WROTE",
+   "t": "『호모 루덴스』"
+  },
+  {
+   "h": "모라벡",
+   "r": "WROTE",
+   "t": "『마음의 아이들』"
+  },
+  {
+   "h": "카너먼",
+   "r": "WROTE",
+   "t": "『생각에 관한 생각』"
+  },
+  {
+   "h": "포퍼",
+   "r": "WROTE",
+   "t": "『열린 사회와 그 적들』"
+  },
+  {
+   "h": "위너",
+   "r": "WROTE",
+   "t": "『과학자의 반란』"
+  },
+  {
+   "h": "데카르트",
+   "r": "WROTE",
+   "t": "『성찰』"
+  },
+  {
+   "h": "카네기",
+   "r": "WROTE",
+   "t": "『부의 복음』"
+  },
+  {
+   "h": "플라톤",
+   "r": "WROTE",
+   "t": "『소크라테스의 변론』"
+  },
+  {
+   "h": "그레이엄",
+   "r": "WROTE",
+   "t": "『현명한 투자자』"
+  },
+  {
+   "h": "슈뢰더",
+   "r": "WROTE",
+   "t": "『스노볼』"
+  },
+  {
+   "h": "하우절",
+   "r": "WROTE",
+   "t": "『돈의 심리학』"
+  },
+  {
+   "h": "멍거",
+   "r": "WROTE",
+   "t": "『인간 오판의 심리학』"
+  },
+  {
+   "h": "버핏",
+   "r": "WROTE",
+   "t": "『버크셔 주주 서한』"
+  },
+  {
+   "h": "버핏",
+   "r": "WROTE",
+   "t": "『주주 안내서』"
+  },
+  {
+   "h": "버핏",
+   "r": "WROTE",
+   "t": "『버핏의 인터뷰와 연설』"
+  },
+  {
+   "h": "버핏",
+   "r": "WROTE",
+   "t": "『버핏의 말(출처 미확인)』"
+  },
+  {
+   "h": "14장",
+   "r": "READS",
+   "t": "1. 건괘(乾)"
+  },
+  {
+   "h": "14장",
+   "r": "READS",
+   "t": "2. 곤괘(坤)"
+  },
+  {
+   "h": "15장",
+   "r": "READS",
+   "t": "3. 둔괘(屯)"
+  },
+  {
+   "h": "15장",
+   "r": "READS",
+   "t": "4. 몽괘(蒙)"
+  },
+  {
+   "h": "16장",
+   "r": "READS",
+   "t": "5. 수괘(需)"
+  },
+  {
+   "h": "16장",
+   "r": "READS",
+   "t": "6. 송괘(訟)"
+  },
+  {
+   "h": "17장",
+   "r": "READS",
+   "t": "7. 사괘(師)"
+  },
+  {
+   "h": "17장",
+   "r": "READS",
+   "t": "8. 비괘(比)"
+  },
+  {
+   "h": "18장",
+   "r": "READS",
+   "t": "9. 소축괘(小畜)"
+  },
+  {
+   "h": "18장",
+   "r": "READS",
+   "t": "10. 리괘(履)"
+  },
+  {
+   "h": "19장",
+   "r": "READS",
+   "t": "11. 태괘(泰)"
+  },
+  {
+   "h": "19장",
+   "r": "READS",
+   "t": "12. 비괘(否)"
+  },
+  {
+   "h": "20장",
+   "r": "READS",
+   "t": "13. 동인괘(同人)"
+  },
+  {
+   "h": "20장",
+   "r": "READS",
+   "t": "14. 대유괘(大有)"
+  },
+  {
+   "h": "21장",
+   "r": "READS",
+   "t": "15. 겸괘(謙)"
+  },
+  {
+   "h": "21장",
+   "r": "READS",
+   "t": "16. 예괘(豫)"
+  },
+  {
+   "h": "22장",
+   "r": "READS",
+   "t": "17. 수괘(隨)"
+  },
+  {
+   "h": "22장",
+   "r": "READS",
+   "t": "18. 고괘(蠱)"
+  },
+  {
+   "h": "23장",
+   "r": "READS",
+   "t": "19. 임괘(臨)"
+  },
+  {
+   "h": "23장",
+   "r": "READS",
+   "t": "20. 관괘(觀)"
+  },
+  {
+   "h": "24장",
+   "r": "READS",
+   "t": "21. 서합괘(噬嗑)"
+  },
+  {
+   "h": "24장",
+   "r": "READS",
+   "t": "22. 비괘(賁)"
+  },
+  {
+   "h": "25장",
+   "r": "READS",
+   "t": "23. 박괘(剝)"
+  },
+  {
+   "h": "25장",
+   "r": "READS",
+   "t": "24. 복괘(復)"
+  },
+  {
+   "h": "26장",
+   "r": "READS",
+   "t": "25. 무망괘(无妄)"
+  },
+  {
+   "h": "26장",
+   "r": "READS",
+   "t": "26. 대축괘(大畜)"
+  },
+  {
+   "h": "27장",
+   "r": "READS",
+   "t": "27. 이괘(頤)"
+  },
+  {
+   "h": "27장",
+   "r": "READS",
+   "t": "28. 대과괘(大過)"
+  },
+  {
+   "h": "28장",
+   "r": "READS",
+   "t": "29. 감괘(坎)"
+  },
+  {
+   "h": "28장",
+   "r": "READS",
+   "t": "30. 리괘(離)"
+  },
+  {
+   "h": "5장",
+   "r": "CITES",
+   "t": "『창조적 진화』",
+   "note_keys": [
+    "faber",
+    "incomp"
+   ]
+  },
+  {
+   "h": "7장",
+   "r": "CITES",
+   "t": "『창조적 진화』",
+   "note_keys": [
+    "slope"
+   ]
+  },
+  {
+   "h": "15장",
+   "r": "CITES",
+   "t": "『창조적 진화』",
+   "note_keys": [
+    "evsnow"
+   ]
+  },
+  {
+   "h": "16장",
+   "r": "CITES",
+   "t": "『창조적 진화』",
+   "note_keys": [
+    "sugar"
+   ]
+  },
+  {
+   "h": "5장",
+   "r": "CITES",
+   "t": "『물질과 기억』",
+   "note_keys": [
+    "twomem",
+    "exchange",
+    "cone"
+   ]
+  },
+  {
+   "h": "6장",
+   "r": "CITES",
+   "t": "『물질과 기억』",
+   "note_keys": [
+    "zone",
+    "red"
+   ]
+  },
+  {
+   "h": "5장",
+   "r": "CITES",
+   "t": "『도덕과 종교의 두 원천』",
+   "note_keys": [
+    "twosources"
+   ]
+  },
+  {
+   "h": "7장",
+   "r": "CITES",
+   "t": "『도덕과 종교의 두 원천』",
+   "note_keys": [
+    "open",
+    "gods"
+   ]
+  },
+  {
+   "h": "8장",
+   "r": "CITES",
+   "t": "『도덕과 종교의 두 원천』",
+   "note_keys": [
+    "ilfaut"
+   ]
+  },
+  {
+   "h": "4장",
+   "r": "CITES",
+   "t": "『웃음』",
+   "note_keys": [
+    "rire"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『의식에 직접 주어진 것들에 관한 시론』",
+   "note_keys": [
+    "essai"
+   ]
+  },
+  {
+   "h": "21장",
+   "r": "CITES",
+   "t": "『정신적 에너지』",
+   "note_keys": [
+    "joie"
+   ]
+  },
+  {
+   "h": "21장",
+   "r": "CITES",
+   "t": "『사유와 운동』",
+   "note_keys": [
+    "camaraderie"
+   ]
+  },
+  {
+   "h": "23장",
+   "r": "CITES",
+   "t": "『사유와 운동』",
+   "note_keys": [
+    "analysis"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『베르그송주의』",
+   "note_keys": [
+    "bergsonisme",
+    "essai"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『차이와 반복』",
+   "note_keys": [
+    "diffrep",
+    "univocity"
+   ]
+  },
+  {
+   "h": "15장",
+   "r": "CITES",
+   "t": "『차이와 반복』",
+   "note_keys": [
+    "swim"
+   ]
+  },
+  {
+   "h": "19장",
+   "r": "CITES",
+   "t": "『차이와 반복』",
+   "note_keys": [
+    "difference"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『차이와 반복』",
+   "note_keys": [
+    "repetition"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『니체와 철학』",
+   "note_keys": [
+    "univocity"
+   ]
+  },
+  {
+   "h": "11장",
+   "r": "CITES",
+   "t": "『니체와 철학』",
+   "note_keys": [
+    "dice"
+   ]
+  },
+  {
+   "h": "12장",
+   "r": "CITES",
+   "t": "『의미의 논리』",
+   "note_keys": [
+    "event"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『프루스트와 기호들』",
+   "note_keys": [
+    "signs"
+   ]
+  },
+  {
+   "h": "15장",
+   "r": "CITES",
+   "t": "『스피노자의 철학』",
+   "note_keys": [
+    "poison"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『내재성: 하나의 삶』",
+   "note_keys": [
+    "immanence"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『천 개의 고원』",
+   "note_keys": [
+    "rhizome"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『철학이란 무엇인가』",
+   "note_keys": [
+    "deussive"
+   ]
+  },
+  {
+   "h": "10장",
+   "r": "CITES",
+   "t": "『철학이란 무엇인가』",
+   "note_keys": [
+    "prince"
+   ]
+  },
+  {
+   "h": "16장",
+   "r": "CITES",
+   "t": "『철학이란 무엇인가』",
+   "note_keys": [
+    "discussion"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『안티 오이디푸스』",
+   "note_keys": [
+    "lack"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "deussive"
+   ]
+  },
+  {
+   "h": "10장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "nohope",
+    "metus",
+    "ttp",
+    "ip47"
+   ]
+  },
+  {
+   "h": "11장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "acquiescentia"
+   ]
+  },
+  {
+   "h": "12장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "cupiditas",
+    "fluct",
+    "fortitudo"
+   ]
+  },
+  {
+   "h": "13장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "liber"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "conatus",
+    "naturans"
+   ]
+  },
+  {
+   "h": "15장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "poison"
+   ]
+  },
+  {
+   "h": "17장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "useful"
+   ]
+  },
+  {
+   "h": "18장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "ip37"
+   ]
+  },
+  {
+   "h": "20장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "ip35"
+   ]
+  },
+  {
+   "h": "21장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "humility"
+   ]
+  },
+  {
+   "h": "22장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "ip54"
+   ]
+  },
+  {
+   "h": "23장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "kinds"
+   ]
+  },
+  {
+   "h": "25장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "ip4"
+   ]
+  },
+  {
+   "h": "27장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "envydef"
+   ]
+  },
+  {
+   "h": "28장",
+   "r": "CITES",
+   "t": "『에티카』",
+   "note_keys": [
+    "securitas",
+    "ip69"
+   ]
+  },
+  {
+   "h": "10장",
+   "r": "CITES",
+   "t": "『신학정치론』",
+   "note_keys": [
+    "ttp"
+   ]
+  },
+  {
+   "h": "17장",
+   "r": "CITES",
+   "t": "『정치론』",
+   "note_keys": [
+    "tp"
+   ]
+  },
+  {
+   "h": "8장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "cycle"
+   ]
+  },
+  {
+   "h": "10장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "qian"
+   ]
+  },
+  {
+   "h": "11장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "tianxing"
+   ]
+  },
+  {
+   "h": "12장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "heng"
+   ]
+  },
+  {
+   "h": "13장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "kan"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "qianlines",
+    "genjian",
+    "zhongfu",
+    "feng",
+    "jiji",
+    "lishuang",
+    "kunlines"
+   ]
+  },
+  {
+   "h": "15장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "zhun",
+    "meng"
+   ]
+  },
+  {
+   "h": "16장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "xusong",
+    "xulines",
+    "song"
+   ]
+  },
+  {
+   "h": "17장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "shi",
+    "bi"
+   ]
+  },
+  {
+   "h": "18장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "xiaochu",
+    "lu"
+   ]
+  },
+  {
+   "h": "19장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "tai",
+    "pi"
+   ]
+  },
+  {
+   "h": "20장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "tongren",
+    "dayou"
+   ]
+  },
+  {
+   "h": "21장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "qianmodest",
+    "yu"
+   ]
+  },
+  {
+   "h": "22장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "sui",
+    "gu"
+   ]
+  },
+  {
+   "h": "23장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "lin",
+    "guan"
+   ]
+  },
+  {
+   "h": "24장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "lunyu",
+    "shihe",
+    "biadorn"
+   ]
+  },
+  {
+   "h": "25장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "bo",
+    "fu"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "pinfu",
+    "wuwang",
+    "dachu",
+    "fuxin"
+   ]
+  },
+  {
+   "h": "27장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "yi",
+    "daguo"
+   ]
+  },
+  {
+   "h": "28장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "kanlines",
+    "li"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『주역 경문』",
+   "note_keys": [
+    "xian"
+   ]
+  },
+  {
+   "h": "8장",
+   "r": "CITES",
+   "t": "『계사전』",
+   "note_keys": [
+    "shengsheng",
+    "cycle"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『계사전』",
+   "note_keys": [
+    "tianzun"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『계사전』",
+   "note_keys": [
+    "zhongfu"
+   ]
+  },
+  {
+   "h": "20장",
+   "r": "CITES",
+   "t": "『계사전』",
+   "note_keys": [
+    "jinlan",
+    "tianzhu"
+   ]
+  },
+  {
+   "h": "21장",
+   "r": "CITES",
+   "t": "『계사전』",
+   "note_keys": [
+    "laoqian",
+    "jiwei"
+   ]
+  },
+  {
+   "h": "24장",
+   "r": "CITES",
+   "t": "『계사전』",
+   "note_keys": [
+    "xiaoe"
+   ]
+  },
+  {
+   "h": "25장",
+   "r": "CITES",
+   "t": "『계사전』",
+   "note_keys": [
+    "yijian",
+    "yanhui"
+   ]
+  },
+  {
+   "h": "27장",
+   "r": "CITES",
+   "t": "『계사전』",
+   "note_keys": [
+    "daguo"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『계사전』",
+   "note_keys": [
+    "bianyi"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "jiji"
+   ]
+  },
+  {
+   "h": "15장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "zhun"
+   ]
+  },
+  {
+   "h": "16장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xusong"
+   ]
+  },
+  {
+   "h": "17장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "shibi"
+   ]
+  },
+  {
+   "h": "18장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xclv"
+   ]
+  },
+  {
+   "h": "19장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xtp"
+   ]
+  },
+  {
+   "h": "20장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xtd"
+   ]
+  },
+  {
+   "h": "21장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "qianmodest"
+   ]
+  },
+  {
+   "h": "22장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xsg"
+   ]
+  },
+  {
+   "h": "23장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xlg"
+   ]
+  },
+  {
+   "h": "24장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xsb"
+   ]
+  },
+  {
+   "h": "25장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xbf"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xwd"
+   ]
+  },
+  {
+   "h": "27장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xyd"
+   ]
+  },
+  {
+   "h": "28장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xkl"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『서괘전』",
+   "note_keys": [
+    "xglower"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『문언전』",
+   "note_keys": [
+    "lishuang"
+   ]
+  },
+  {
+   "h": "15장",
+   "r": "CITES",
+   "t": "『문언전』",
+   "note_keys": [
+    "jishan"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『설괘전』",
+   "note_keys": [
+    "shuogua"
+   ]
+  },
+  {
+   "h": "12장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "butterfly",
+    "paoding"
+   ]
+  },
+  {
+   "h": "13장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "wangyan"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "xiaoyao"
+   ]
+  },
+  {
+   "h": "16장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "bian"
+   ]
+  },
+  {
+   "h": "17장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "haoliang",
+    "yingren"
+   ]
+  },
+  {
+   "h": "18장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "tiger"
+   ]
+  },
+  {
+   "h": "20장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "jiaoliao"
+   ]
+  },
+  {
+   "h": "22장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "mirror"
+   ]
+  },
+  {
+   "h": "23장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "danshui"
+   ]
+  },
+  {
+   "h": "24장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "diaozhuo"
+   ]
+  },
+  {
+   "h": "28장",
+   "r": "CITES",
+   "t": "『장자(책)』",
+   "note_keys": [
+    "gupen"
+   ]
+  },
+  {
+   "h": "8장",
+   "r": "CITES",
+   "t": "『판단력 비판』",
+   "note_keys": [
+    "grass"
+   ]
+  },
+  {
+   "h": "8장",
+   "r": "CITES",
+   "t": "『실천이성 비판』",
+   "note_keys": [
+    "grass"
+   ]
+  },
+  {
+   "h": "8장",
+   "r": "CITES",
+   "t": "『도덕형이상학 정초』",
+   "note_keys": [
+    "autonomy"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『즐거운 학문』",
+   "note_keys": [
+    "gaya"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『이 사람을 보라』",
+   "note_keys": [
+    "amorfati"
+   ]
+  },
+  {
+   "h": "11장",
+   "r": "CITES",
+   "t": "『그리스 비극 시대의 철학』",
+   "note_keys": [
+    "aion"
+   ]
+  },
+  {
+   "h": "10장",
+   "r": "CITES",
+   "t": "『두려움과 떨림』",
+   "note_keys": [
+    "trembling"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『두려움과 떨림』",
+   "note_keys": [
+    "faith",
+    "taxcollector"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『반복(키르케고르)』",
+   "note_keys": [
+    "repetition"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『그 단독자』",
+   "note_keys": [
+    "crowd"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『키르케고르의 일기』",
+   "note_keys": [
+    "backwards"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『죽음에 이르는 병』",
+   "note_keys": [
+    "qualitative"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『존재와 시간』",
+   "note_keys": [
+    "heidegger"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『숲길』",
+   "note_keys": [
+    "holzwege"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『헤겔에서 니체로』",
+   "note_keys": [
+    "loewith"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『역사의 의미』",
+   "note_keys": [
+    "loewith2"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『잠언과 성찰』",
+   "note_keys": [
+    "goethe"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『시와 진실』",
+   "note_keys": [
+    "goethespinoza"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『변화 속의 지속(시)』",
+   "note_keys": [
+    "dauer"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『법철학 강요』",
+   "note_keys": [
+    "vernunft"
+   ]
+  },
+  {
+   "h": "11장",
+   "r": "CITES",
+   "t": "『헤라클레이토스 단편』",
+   "note_keys": [
+    "aion"
+   ]
+  },
+  {
+   "h": "13장",
+   "r": "CITES",
+   "t": "『헤라클레이토스 단편』",
+   "note_keys": [
+    "river"
+   ]
+  },
+  {
+   "h": "4장",
+   "r": "CITES",
+   "t": "『논어』",
+   "note_keys": [
+    "zhi"
+   ]
+  },
+  {
+   "h": "24장",
+   "r": "CITES",
+   "t": "『논어』",
+   "note_keys": [
+    "lunyu"
+   ]
+  },
+  {
+   "h": "13장",
+   "r": "CITES",
+   "t": "『맹자(책)』",
+   "note_keys": [
+    "mencius"
+   ]
+  },
+  {
+   "h": "8장",
+   "r": "CITES",
+   "t": "『중용』",
+   "note_keys": [
+    "cheng"
+   ]
+  },
+  {
+   "h": "12장",
+   "r": "CITES",
+   "t": "『여씨춘추』",
+   "note_keys": [
+    "wuji"
+   ]
+  },
+  {
+   "h": "24장",
+   "r": "CITES",
+   "t": "『여씨춘추』",
+   "note_keys": [
+    "confucius"
+   ]
+  },
+  {
+   "h": "21장",
+   "r": "CITES",
+   "t": "『시경』",
+   "note_keys": [
+    "shijing"
+   ]
+  },
+  {
+   "h": "24장",
+   "r": "CITES",
+   "t": "『노자(책)』",
+   "note_keys": [
+    "diaozhuo"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『노자(책)』",
+   "note_keys": [
+    "holzwege"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『되찾은 시간』",
+   "note_keys": [
+    "proust"
+   ]
+  },
+  {
+   "h": "4장",
+   "r": "CITES",
+   "t": "『호모 루덴스』",
+   "note_keys": [
+    "ludens"
+   ]
+  },
+  {
+   "h": "4장",
+   "r": "CITES",
+   "t": "『마음의 아이들』",
+   "note_keys": [
+    "moravec"
+   ]
+  },
+  {
+   "h": "6장",
+   "r": "CITES",
+   "t": "『생각에 관한 생각』",
+   "note_keys": [
+    "fast"
+   ]
+  },
+  {
+   "h": "7장",
+   "r": "CITES",
+   "t": "『열린 사회와 그 적들』",
+   "note_keys": [
+    "open"
+   ]
+  },
+  {
+   "h": "7장",
+   "r": "CITES",
+   "t": "『과학자의 반란』",
+   "note_keys": [
+    "wiener"
+   ]
+  },
+  {
+   "h": "6장",
+   "r": "CITES",
+   "t": "『성찰』",
+   "note_keys": [
+    "descartes"
+   ]
+  },
+  {
+   "h": "4장",
+   "r": "CITES",
+   "t": "『부의 복음』",
+   "note_keys": [
+    "pledge"
+   ]
+  },
+  {
+   "h": "4장",
+   "r": "CITES",
+   "t": "『소크라테스의 변론』",
+   "note_keys": [
+    "zhi"
+   ]
+  },
+  {
+   "h": "1장",
+   "r": "CITES",
+   "t": "『현명한 투자자』",
+   "note_keys": [
+    "mrmarket"
+   ]
+  },
+  {
+   "h": "2장",
+   "r": "CITES",
+   "t": "『현명한 투자자』",
+   "note_keys": [
+    "mos"
+   ]
+  },
+  {
+   "h": "11장",
+   "r": "CITES",
+   "t": "『스노볼』",
+   "note_keys": [
+    "snowball"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『스노볼』",
+   "note_keys": [
+    "amex"
+   ]
+  },
+  {
+   "h": "27장",
+   "r": "CITES",
+   "t": "『돈의 심리학』",
+   "note_keys": [
+    "housel"
+   ]
+  },
+  {
+   "h": "27장",
+   "r": "CITES",
+   "t": "『인간 오판의 심리학』",
+   "note_keys": [
+    "envy"
+   ]
+  },
+  {
+   "h": "1장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "mrmarket",
+    "capital"
+   ]
+  },
+  {
+   "h": "2장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "tide",
+    "coc"
+   ]
+  },
+  {
+   "h": "3장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "abdication"
+   ]
+  },
+  {
+   "h": "6장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "inactivity"
+   ]
+  },
+  {
+   "h": "10장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "greedy"
+   ]
+  },
+  {
+   "h": "12장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "cigar"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "wmd"
+   ]
+  },
+  {
+   "h": "15장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "coke1936"
+   ]
+  },
+  {
+   "h": "16장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "nfm"
+   ]
+  },
+  {
+   "h": "18장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "architect",
+    "dexter"
+   ]
+  },
+  {
+   "h": "21장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "geico",
+    "fivemin"
+   ]
+  },
+  {
+   "h": "22장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "textile"
+   ]
+  },
+  {
+   "h": "23장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "america"
+   ]
+  },
+  {
+   "h": "24장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "genre",
+    "cockroach",
+    "ebitda"
+   ]
+  },
+  {
+   "h": "27장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "elephant"
+   ]
+  },
+  {
+   "h": "29장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "voting"
+   ]
+  },
+  {
+   "h": "저자 후기",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "fathertime"
+   ]
+  },
+  {
+   "h": "20장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "classb",
+    "fatwallet"
+   ]
+  },
+  {
+   "h": "19장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "cashfloor"
+   ]
+  },
+  {
+   "h": "17장",
+   "r": "CITES",
+   "t": "『버크셔 주주 서한』",
+   "note_keys": [
+    "hostile"
+   ]
+  },
+  {
+   "h": "9장",
+   "r": "CITES",
+   "t": "『주주 안내서』",
+   "note_keys": [
+    "owner"
+   ]
+  },
+  {
+   "h": "18장",
+   "r": "CITES",
+   "t": "『주주 안내서』",
+   "note_keys": [
+    "partners"
+   ]
+  },
+  {
+   "h": "2장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "salomon"
+   ]
+  },
+  {
+   "h": "3장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "dumbest",
+    "google"
+   ]
+  },
+  {
+   "h": "13장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "apple"
+   ]
+  },
+  {
+   "h": "27장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "ltcm"
+   ]
+  },
+  {
+   "h": "14장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "harem"
+   ]
+  },
+  {
+   "h": "21장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "bofa"
+   ]
+  },
+  {
+   "h": "23장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "teacher"
+   ]
+  },
+  {
+   "h": "25장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "airlines"
+   ]
+  },
+  {
+   "h": "26장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "mcbreakfast"
+   ]
+  },
+  {
+   "h": "20장",
+   "r": "CITES",
+   "t": "『버핏의 인터뷰와 연설』",
+   "note_keys": [
+    "flipphone"
+   ]
+  },
+  {
+   "h": "1장",
+   "r": "CITES",
+   "t": "『버핏의 말(출처 미확인)』",
+   "note_keys": [
+    "self"
+   ]
+  },
+  {
+   "h": "2장",
+   "r": "CITES",
+   "t": "『버핏의 말(출처 미확인)』",
+   "note_keys": [
+    "rule1",
+    "rep"
+   ]
+  },
+  {
+   "h": "17장",
+   "r": "CITES",
+   "t": "『버핏의 말(출처 미확인)』",
+   "note_keys": [
+    "integrity"
+   ]
+  },
+  {
+   "h": "18장",
+   "r": "CITES",
+   "t": "『버핏의 말(출처 미확인)』",
+   "note_keys": [
+    "risk"
+   ]
+  },
+  {
+   "h": "22장",
+   "r": "CITES",
+   "t": "『버핏의 말(출처 미확인)』",
+   "note_keys": [
+    "sleep"
+   ]
+  },
+  {
+   "h": "25장",
+   "r": "CITES",
+   "t": "『버핏의 말(출처 미확인)』",
+   "note_keys": [
+    "aeroholic"
+   ]
+  },
+  {
+   "h": "4장",
+   "r": "CITES",
+   "t": "『버핏의 말(출처 미확인)』",
+   "note_keys": [
+    "tap"
+   ]
+  },
+  {
+   "h": "1장",
+   "r": "MENTIONS",
+   "t": "그레이엄"
+  },
+  {
+   "h": "1장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "1장",
+   "r": "MENTIONS",
+   "t": "생성"
+  },
+  {
+   "h": "1장",
+   "r": "MENTIONS",
+   "t": "미스터 마켓"
+  },
+  {
+   "h": "1장",
+   "r": "MENTIONS",
+   "t": "내재가치"
+  },
+  {
+   "h": "1장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "1장",
+   "r": "MENTIONS",
+   "t": "해자"
+  },
+  {
+   "h": "1장",
+   "r": "MENTIONS",
+   "t": "애플 투자"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "그레이엄"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "멍거"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "지연"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "안전마진"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "내재가치"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "아무것도 하지 않기"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "평판"
+  },
+  {
+   "h": "2장",
+   "r": "MENTIONS",
+   "t": "살로몬 사태"
+  },
+  {
+   "h": "3장",
+   "r": "MENTIONS",
+   "t": "멍거"
+  },
+  {
+   "h": "3장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "3장",
+   "r": "MENTIONS",
+   "t": "1951년 가이코의 토요일"
+  },
+  {
+   "h": "3장",
+   "r": "MENTIONS",
+   "t": "섬유 공장 20년"
+  },
+  {
+   "h": "3장",
+   "r": "MENTIONS",
+   "t": "자회사에 맡기기"
+  },
+  {
+   "h": "3장",
+   "r": "MENTIONS",
+   "t": "버크셔 주주총회"
+  },
+  {
+   "h": "3장",
+   "r": "MENTIONS",
+   "t": "멍거와의 우정"
+  },
+  {
+   "h": "3장",
+   "r": "MENTIONS",
+   "t": "사람을 믿은 아픔"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "공자"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "하위징아"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "모라벡"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "카네기"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "플라톤"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "소크라테스"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "웃음의 원리"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "모르는 것을 안다고 하지 않음"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "탭댄스"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "이미 넉넉한 돈"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "99퍼센트 기부"
+  },
+  {
+   "h": "4장",
+   "r": "MENTIONS",
+   "t": "사람을 믿은 아픔"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "하위징아"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "순수 기억"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "습관 기억"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "기억의 원뿔"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "직관"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "영혼의 보충"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "호모 파베르"
+  },
+  {
+   "h": "5장",
+   "r": "MENTIONS",
+   "t": "놀이하는 인간"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "카너먼"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "데카르트"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "지연"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "긴장과 이완"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "기억의 원뿔"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "현실화"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "시스템 1과 2"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "정신과 물질의 이원론"
+  },
+  {
+   "h": "6장",
+   "r": "MENTIONS",
+   "t": "아무것도 하지 않기"
+  },
+  {
+   "h": "7장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "7장",
+   "r": "MENTIONS",
+   "t": "포퍼"
+  },
+  {
+   "h": "7장",
+   "r": "MENTIONS",
+   "t": "위너"
+  },
+  {
+   "h": "7장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "7장",
+   "r": "MENTIONS",
+   "t": "지연"
+  },
+  {
+   "h": "7장",
+   "r": "MENTIONS",
+   "t": "생명의 약동"
+  },
+  {
+   "h": "7장",
+   "r": "MENTIONS",
+   "t": "닫힌 사회"
+  },
+  {
+   "h": "7장",
+   "r": "MENTIONS",
+   "t": "열린 사회"
+  },
+  {
+   "h": "7장",
+   "r": "MENTIONS",
+   "t": "영혼의 보충"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "칸트"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "유교 전통"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "생명의 약동"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "직관"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "닫힌 사회"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "영혼의 보충"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "내재성"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "생성"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "생생"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "되돌아옴"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "궁하면 변한다"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "자율"
+  },
+  {
+   "h": "8장",
+   "r": "MENTIONS",
+   "t": "정언명령"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "칸트"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "니체"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "프루스트"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "리만"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "가타리"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "기억의 원뿔"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "생명의 약동"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "직관"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "역동적 종교"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "다양체"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "잠재적인 것"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "현실화"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "내재성"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "생성"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "반복 속의 차이"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "리좀"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "존재의 일의성"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "방법으로서의 직관"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "신 즉 자연"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "생생"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "하늘은 높고 땅은 낮다"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "자율"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "영원회귀"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "안전마진"
+  },
+  {
+   "h": "9장",
+   "r": "MENTIONS",
+   "t": "내재가치"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "키르케고르"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "지연"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "잠재적인 것"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "현실화"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "내재성"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "반복 속의 차이"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "희망과 공포"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "적합한 인식"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "안도"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "잠룡과 항룡"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "신앙"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "미스터 마켓"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "내재가치"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "10장",
+   "r": "MENTIONS",
+   "t": "남들이 탐욕스러울 때 두려워하기"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "니체"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "헤라클레이토스"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "슈뢰더"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "기억의 원뿔"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "주사위 던지기"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "마음의 평정"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "필연을 이해하는 자유"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "두터운 덕으로 실음"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "스스로 굳세어짐"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "놀이하는 아이"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "11장",
+   "r": "MENTIONS",
+   "t": "탭댄스"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "여불위"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "플라톤"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "둔스 스코투스"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "그레이엄"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "멍거"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "지연"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "습관 기억"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "닫힌 사회"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "잠재적인 것"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "현실화"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "내재성"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "생성"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "존재의 일의성"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "일어난 일에 걸맞은 사람"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "생산하는 욕망"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "탈주선"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "마음의 평정"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "욕망은 인간의 본질"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "마음의 동요"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "굳건함"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "생생"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "궁하면 변한다"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "겸손"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "방향을 바꾸지 않음"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "易의 세 뜻"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "나비의 꿈"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "포정해우"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "만물제동"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "쓸모없음의 쓸모"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "주어진 것을 편히 여김"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "소요유"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "12장",
+   "r": "MENTIONS",
+   "t": "꽁초에서 훌륭한 기업으로"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "헤라클레이토스"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "맹자"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "플라톤"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "지연"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "기억의 원뿔"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "생명의 약동"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "내재성"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "반복 속의 차이"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "믿음을 잃지 않는 물"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "믿음(信)"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "포정해우"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "말을 잊음"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "같은 강 다른 물"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "웅덩이를 채우고 나아감"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "내재가치"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "애플 투자"
+  },
+  {
+   "h": "13장",
+   "r": "MENTIONS",
+   "t": "사람을 믿은 아픔"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "프루스트"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "그레이엄"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "멍거"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "슈뢰더"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "현실화"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "생성"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "리좀"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "기호로서의 배움"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "코나투스"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "능산적 자연"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "잠룡과 항룡"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "머리 없는 용들"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "뛰거나 못에 머물거나"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "서리를 밟으면 얼음이 온다"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "두터운 덕으로 실음"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "겸손"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "기미를 봄"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "믿음(信)"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "끝나지 않는 끝"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "깊은 물과 큰 배"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "소요유"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "남들이 탐욕스러울 때 두려워하기"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "1969년 투자조합 해산"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "아메리칸 익스프레스 투자"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "보험 플로트"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "파생상품 경고"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "1974년 폭락장"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "자회사에 맡기기"
+  },
+  {
+   "h": "14장",
+   "r": "MENTIONS",
+   "t": "주주 서한 쓰기"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "그레이엄"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "멍거"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "반복 속의 차이"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "함께 하며 배우기"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "서리를 밟으면 얼음이 온다"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "15장",
+   "r": "MENTIONS",
+   "t": "코카콜라 투자"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "가타리"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "기다림"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "시작을 꾀함"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "논쟁은 옳고 그름을 못 가린다"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "내재가치"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "네브래스카 퍼니처 마트"
+  },
+  {
+   "h": "16장",
+   "r": "MENTIONS",
+   "t": "닷컴 거품을 비켜 간 1999년"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "멍거"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "순수 기억"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "습관 기억"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "굳건함"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "다중의 힘"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "사람에게 가장 이로운 것은 사람"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "포정해우"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "물고기의 즐거움"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "영인과 장석"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "단독자"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "평판"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "1969년 투자조합 해산"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "네브래스카 퍼니처 마트"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "자회사에 맡기기"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "주주 서한 쓰기"
+  },
+  {
+   "h": "17장",
+   "r": "MENTIONS",
+   "t": "버크셔 주주총회"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "멍거"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "잠재적인 것"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "현실화"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "함께 누리는 선"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "짙은 구름"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "호랑이 꼬리 밟기"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "영인과 장석"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "호랑이 사육사"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "내재가치"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "남들이 탐욕스러울 때 두려워하기"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "덱스터 슈즈"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "주주 서한 쓰기"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "멍거와의 우정"
+  },
+  {
+   "h": "18장",
+   "r": "MENTIONS",
+   "t": "주주를 동업자로"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "니체"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "닫힌 사회"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "반복 속의 차이"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "조심하라(카우테)"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "되돌아옴"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "서리를 밟으면 얼음이 온다"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "기다림"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "호랑이 꼬리 밟기"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "뽕나무에 매기"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "영원회귀"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "해자"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "닷컴 거품을 비켜 간 1999년"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "현금 쌓아 두기"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "주주 서한 쓰기"
+  },
+  {
+   "h": "19장",
+   "r": "MENTIONS",
+   "t": "연봉 10만 달러"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "공자"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "닫힌 사회"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "열린 사회"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "들에서 함께함"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "두 사람의 한마음"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "믿음(信)"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "뱁새의 한 가지"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "소요유"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "애플 투자"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "버크셔 주주총회"
+  },
+  {
+   "h": "20장",
+   "r": "MENTIONS",
+   "t": "이미 넉넉한 돈"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "공자"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "그레이엄"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "직관"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "기쁨과 쾌락"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "마음의 평정"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "겸손은 덕이 아니다"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "서리를 밟으면 얼음이 온다"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "겸손"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "기미를 봄"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "탭댄스"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "1951년 가이코의 토요일"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "섬유 공장 20년"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "2008년 금융위기 투자"
+  },
+  {
+   "h": "21장",
+   "r": "MENTIONS",
+   "t": "주주 서한 쓰기"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "멍거"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "적합한 인식"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "겸손은 덕이 아니다"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "후회는 덕이 아니다"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "시작을 꾀함"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "때를 따름"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "아버지의 일을 너그럽게 함"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "거울 같은 마음"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "평판"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "코카콜라 투자"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "살로몬 사태"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "섬유 공장 20년"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "꽁초에서 훌륭한 기업으로"
+  },
+  {
+   "h": "22장",
+   "r": "MENTIONS",
+   "t": "주주 서한 쓰기"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "공자"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "직관"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "세 가지 인식"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "되돌아옴"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "아버지의 일을 너그럽게 함"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "내 삶을 돌아봄"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "물처럼 담담한 사귐"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "섬유 공장 20년"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "주주 서한 쓰기"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "버크셔 주주총회"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "월가의 달콤한 제안"
+  },
+  {
+   "h": "23장",
+   "r": "MENTIONS",
+   "t": "교사로 기억되기"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "공자"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "노자"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "여불위"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "꾸밈없는 꾸밈"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "작은 잘못의 누적"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "깨물어 끊음"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "포정해우"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "소박함으로 돌아감"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "바람과 풀"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "파생상품 경고"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "주주 서한 쓰기"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "회계의 바퀴벌레"
+  },
+  {
+   "h": "24장",
+   "r": "MENTIONS",
+   "t": "교사로 기억되기"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "공자"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "생명의 약동"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "코나투스"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "먹히지 않은 열매"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "멀리 가기 전에 돌아옴"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "천지의 마음"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "거듭 돌아옴"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "易의 세 뜻"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "쉽고 간단함"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "해자"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "보험 플로트"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "항공주 매매"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "신문 사업의 쇠퇴"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "주주 서한 쓰기"
+  },
+  {
+   "h": "25장",
+   "r": "MENTIONS",
+   "t": "버크셔 주주총회"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "칸트"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "니체"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "키르케고르"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "하이데거"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "뢰비트"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "괴테"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "헤겔"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "마르크스"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "기억의 원뿔"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "생성"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "반복 속의 차이"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "일어난 일에 걸맞은 사람"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "되돌아옴"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "뛰거나 못에 머물거나"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "겸손"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "기미를 봄"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "거듭 돌아옴"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "잘못 없는 재앙"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "크게 쌓음"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "믿음(信)"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "끝나지 않는 끝"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "易의 세 뜻"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "자율"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "영원회귀"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "아모르 파티"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "도약"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "단독자"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "신앙"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "믿음의 기사"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "이성과 현실의 화해"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "진보라는 믿음 비판"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "변화 속의 지속"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "아무것도 하지 않기"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "남들이 탐욕스러울 때 두려워하기"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "1969년 투자조합 해산"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "네브래스카 퍼니처 마트"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "닷컴 거품을 비켜 간 1999년"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "항공주 매매"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "하루 500쪽 읽기"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "사람을 믿은 아픔"
+  },
+  {
+   "h": "26장",
+   "r": "MENTIONS",
+   "t": "맥도날드 아침"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "키르케고르"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "공자"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "멍거"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "하우절"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "함께 누리는 선"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "질투"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "신령한 거북"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "홀로 서도 두렵지 않음"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "휘어진 들보"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "단독자"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "현금 쌓아 두기"
+  },
+  {
+   "h": "27장",
+   "r": "MENTIONS",
+   "t": "LTCM 붕괴"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "맹자"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "잠재적인 것"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "현실화"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "희망과 공포"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "안도"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "위험을 피하는 덕"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "머리 없는 용들"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "믿음을 잃지 않는 물"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "밝음을 이음"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "질그릇을 두드리는 노래"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "동이를 두드린 장자"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "웅덩이를 채우고 나아감"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "내재가치"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "능력의 범위"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "탭댄스"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "2008년 금융위기 투자"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "현금 쌓아 두기"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "버크셔 주주총회"
+  },
+  {
+   "h": "28장",
+   "r": "MENTIONS",
+   "t": "에이블 승계"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "들뢰즈"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "스피노자"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "칸트"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "키르케고르"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "하이데거"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "공자"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "노자"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "유교 전통"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "불교"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "가타리"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "바르트"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "그레이엄"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "생명의 약동"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "직관"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "열린 사회"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "역동적 종교"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "잠재적인 것"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "내재성"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "생성"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "생산하는 욕망"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "탈주선"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "신 즉 자연"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "생생"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "나비의 꿈"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "포정해우"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "만물제동"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "소요유"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "단독자"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "죽음을 향한 존재"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "세인"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "내맡김"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "공과 무아"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "미스터 마켓"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "투표 기계와 저울"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "평판"
+  },
+  {
+   "h": "29장",
+   "r": "MENTIONS",
+   "t": "교사로 기억되기"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "베르그송"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "주역"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "장자"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "버핏"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "지속"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "아버지의 일을 너그럽게 함"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "밝음을 이음"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "질그릇을 두드리는 노래"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "모르는 것을 안다고 하지 않음"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "해자"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "복리의 눈덩이"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "너그러운 시간의 아버지"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "탭댄스"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "섬유 공장 20년"
+  },
+  {
+   "h": "저자 후기",
+   "r": "MENTIONS",
+   "t": "99퍼센트 기부"
+  }
+ ]
+}
