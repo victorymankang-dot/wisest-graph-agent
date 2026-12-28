@@ -18,6 +18,10 @@
 
 ## 실행
 
+설치 없이 써 보기: [wisest-graph-agent.streamlit.app](https://wisest-graph-agent.streamlit.app/) (한동안 쓰지 않으면 잠들어 있으니, 깨우는 버튼을 누르고 잠시 기다려 주세요)
+
+내려받아 실행하기:
+
 ```bash
 pip install -r requirements.txt
 streamlit run app.py                 # 데모 화면
