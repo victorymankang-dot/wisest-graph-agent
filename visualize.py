@@ -16,7 +16,7 @@ from graph_store import IDEA, KO, LINEAGE, GraphStore
 OUT = Path(__file__).parent / "output"
 NODE = {"Thinker": ("#2F5D8A", "사상가"), "Work": ("#8C6D46", "저작"), "Concept": ("#C9A227", "개념"), "Case": ("#3E7D5A", "투자 장면"),
         "Hexagram": ("#7A5C99", "괘"), "Chapter": ("#8A8F98", "장"), "Passage": ("#D9CBB0", "각주"), "Question": ("#B5533C", "책의 물음"),
-        "Text": ("#B9A3CF", "경문"), "Trigram": ("#4F8FA8", "팔괘")}
+        "Text": ("#B9A3CF", "경문"), "Trigram": ("#4F8FA8", "팔괘"), "Comment": ("#C2331F", "주석")}
 EDGE = {"RESONATES_WITH": ("#C9A227", "공명"), "CONTRASTS_WITH": ("#B5533C", "대비"), "DEVELOPS": ("#2F5D8A", "계승과 변형"),
         "ILLUMINATES": ("#3E7D5A", "투자 장면을 비춤"), "LINEAGE": ("#7C4A2D", "사상의 계보")}
 REST = "#C3C6CC"
@@ -39,8 +39,8 @@ def network_html(store, edges, center=(), height="560px"):
     net = Network(height=height, width="100%", directed=True, bgcolor="#FFFFFF", font_color="#22262B", cdn_resources="in_line")
     for n in dict.fromkeys([*center, *(x for e in edges for x in (e["h"], e["t"]))]):
         d, main = store.nodes[n], n in center
-        tip = f"{NODE[d['type']][1]}: {n}" + "".join(f"\n{d[k]}" for k in ("gist", "en") if d.get(k))
-        net.add_node(n, label=wrap(d.get("gist", n)[:22] + "…" if d["type"] in ("Passage", "Text") else n[:26]), title=tip,
+        tip = f"{NODE[d['type']][1]}: {n}" + "".join(f"\n{d[k][:160]}" for k in ("gist", "ko", "en") if d.get(k))
+        net.add_node(n, label=wrap(d.get("gist", n)[:22] + "…" if d["type"] in ("Passage", "Text", "Comment") else n[:26]), title=tip,
                      color=NODE[d["type"]][0], size=26 if main else 15, borderWidth=3 if main else 1,
                      font={"size": 19 if main else 15, "face": "Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, sans-serif"})
     for e in edges:

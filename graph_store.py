@@ -9,14 +9,14 @@ from pathlib import Path
 DATA = Path(__file__).parent / "data"
 IDEA = {"RESONATES_WITH", "CONTRASTS_WITH", "DEVELOPS", "ILLUMINATES"}   # 왜 이어지는지를 아는 관계
 LINEAGE = {"INFLUENCED", "STUDIED", "CRITICIZED", "TAUGHT", "RESPONDED_TO", "WORKED_WITH"}   # 사상가의 배경
-BOOK_OF_CHANGES = {"HAS_TEXT", "UPPER", "LOWER", "NEXT", "INVERTED", "OPPOSITE"}   # 괘의 짜임과 경문
+BOOK_OF_CHANGES = {"SHARES_WORDS", "EXPLAINED_BY", "HAS_TEXT", "UPPER", "LOWER", "NEXT", "INVERTED", "OPPOSITE"}   # 괘의 짜임과 경문
 CITE = {"READS", "CITES", "MENTIONS", "HAS_NOTE", "FROM_WORK", "GROUNDED_IN", "WROTE", "HOLDS"}
 KO = {"RESONATES_WITH": "공명한다", "CONTRASTS_WITH": "갈라진다", "DEVELOPS": "이어받아 바꾼다", "ILLUMINATES": "비춘다",
       "HOLDS": "제시했다", "GROUNDED_IN": "각주에 근거한다", "HAS_NOTE": "각주를 단다", "FROM_WORK": "에서 가져왔다",
       "WROTE": "썼다", "READS": "읽는다", "EXPRESSED_IN": "괘에 담겼다", "ASKS": "묻는다", "ABOUT": "에 관한 물음이다",
       "INFLUENCED": "영향을 주었다", "STUDIED": "다시 해석했다", "CITES": "인용한다", "MENTIONS": "언급한다",
       "CRITICIZED": "비판했다", "TAUGHT": "가르쳤다", "RESPONDED_TO": "응답했다", "WORKED_WITH": "함께 썼다",
-      "HAS_TEXT": "경문으로 갖는다", "UPPER": "위에 둔다", "LOWER": "아래에 둔다", "NEXT": "다음 차례로 둔다",
+      "SHARES_WORDS": "말을 함께 쓴다", "EXPLAINED_BY": "이렇게 풀이된다", "HAS_TEXT": "경문으로 갖는다", "UPPER": "위에 둔다", "LOWER": "아래에 둔다", "NEXT": "다음 차례로 둔다",
       "INVERTED": "뒤집으면 된다", "OPPOSITE": "음양을 바꾸면 된다"}
 # 경로 비용. 이유가 적힌 관계가 가장 싸고, 같은 장이나 같은 저작에 함께 있다는 관계는 비싸다
 COST = {**dict.fromkeys(IDEA, 1.0), "HOLDS": 1.8, "EXPRESSED_IN": 2.5,
@@ -41,7 +41,7 @@ class GraphStore:
             self.adj[e["t"]].append((e["h"], e))
         self.names = []
         for n, d in self.nodes.items():
-            if d["type"] in ("Passage", "Question", "Text"):
+            if d["type"] in ("Passage", "Question", "Text", "Comment"):
                 continue
             forms = {n, re.sub(r"\([^)]*\)$", "", n), *d["aliases"]}
             for a in forms:

@@ -66,6 +66,21 @@ def test_every_suggested_question_has_an_answer():
     assert len(asked) > 100
 
 
+def test_every_place_of_the_64_hexagrams_has_commentary():
+    app = build_agent("full")
+    hexes = [n for n, d in app.store.nodes.items() if d["type"] == "Hexagram"]
+    assert len(hexes) == 64
+    for h in hexes:
+        for place in ("괘사", "대상전", "초효", "이효", "삼효", "사효", "오효", "상효"):
+            r = app.invoke({"question": f"{h} {place}에 대한 정이의 주석은?"})
+            assert r["intent"] == "comment" and r["triples"][0]["t"] == f"{h} {place}", (h, place, r["trace"])
+
+
+def test_line_names_are_understood():
+    r = run("항괘(恒) 구삼을 정이와 주희는 어떻게 풀이했나?", "full")
+    assert r["triples"][0]["t"].endswith("삼효") and len(r["triples"]) == 3
+
+
 def test_reply_text_reads_blocks():
     from agent import reply_text
     blocks = [{"type": "thinking", "thinking": "..."}, {"type": "text", "text": "지연은 틈이다 [T1]."}]

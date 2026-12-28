@@ -4,3 +4,8 @@ __pycache__/
 .env
 .streamlit/secrets.toml
 wisest-investor/
+
+# 2권 집필 노트는 공개하지 않습니다
+vol2/
+*.orig
+*.rej

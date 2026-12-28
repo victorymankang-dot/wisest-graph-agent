@@ -63,6 +63,22 @@ python build_graph.py --book ../wisest-investor
 | `data/checks.csv`, `data/judgments.csv` | 확인 문항과 판정 |
 | `REPORT.md` | 과제 보고서 |
 
+## 64괘 확장판
+
+이 갈래(`iching64`)는 `main`에 있는 과제 제출본에 다음을 더한 판입니다. 과제 채점은 `main`을 봐 주세요.
+
+- 64괘의 괘사, 효사, 대상전 전체와 공자의 십익, 정이 『이천역전』, 주희 『주역본의』
+- `reader/`: 설치 없이 여는 독자용 페이지(`index.html`, `iching.json`)
+- 에이전트: `python agent.py "항괘(恒) 구삼을 정이와 주희는 어떻게 풀이했나?"`
+
+```bash
+python iching/build_iching.py --src ../src                              # 원전을 자리마다 정렬
+python iching/enrich.py --src ../src --book ../wisest-investor          # 풀이, 십익, 1권과의 연결
+python iching/extend_graph.py                                           # data/graph_full.json
+```
+
+`../src`에는 [Kanseki Repository](https://www.kanripo.org/)의 KR1a0001(周易), KR1a0016(伊川易傳), KR1a0032(周易本義)를 둡니다. 원전은 저작권이 끝난 고전이지만 전산본 저장소에서 이용 조건 표시를 찾지 못했습니다. 다시 쓰려는 분은 직접 확인하세요. 우리말 풀이 가운데 '초벌'과 두 주석의 한 줄 요지는 AI가 쓴 초안입니다.
+
 ## 저작권과 고지
 
-책 원고 전문은 이 저장소에 없습니다. 근거 인용과 주역 경문(한문 포함)은 본문과 각주 글자의 9.1%이며 저작권은 저자에게 있습니다. 책은 가상 대화이고 워런 버핏, 버크셔 해서웨이와 무관합니다. 책 속 Claude의 답변은 AI가 쓴 글을 저자가 편집한 것입니다. 사상가 사이의 관계 가운데 7건은 [한국어 위키백과](https://ko.wikipedia.org)의 「앙리 베르그송」, 「질 들뢰즈」, 「바뤼흐 스피노자」, 「장자」 문서를 참고해 다시 썼습니다(CC BY-SA 4.0).
+책 원고 전문은 이 저장소에 없습니다. 근거 인용과 주역 경문(한문 포함)은 본문과 각주 글자의 9.1%이며(`main` 기준) 저작권은 저자에게 있습니다. 책은 가상 대화이고 워런 버핏, 버크셔 해서웨이와 무관합니다. 책 속 Claude의 답변은 AI가 쓴 글을 저자가 편집한 것입니다. 사상가 사이의 관계 가운데 7건은 [한국어 위키백과](https://ko.wikipedia.org)의 「앙리 베르그송」, 「질 들뢰즈」, 「바뤼흐 스피노자」, 「장자」 문서를 참고해 다시 썼습니다(CC BY-SA 4.0).

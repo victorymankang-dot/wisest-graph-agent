@@ -21,7 +21,7 @@ S.setdefault("ask", None)
 
 with st.sidebar:
     st.header("설정")
-    graph = st.radio("그래프", ["after", "before"], format_func={"after": "사유 그래프 (바꾼 뒤)", "before": "찾아보기 그래프 (바꾸기 전)"}.get)
+    graph = st.radio("그래프", ["full", "after", "before"], format_func={"full": "64괘 확장 (정이·주희 주석)", "after": "사유 그래프 (바꾼 뒤)", "before": "찾아보기 그래프 (바꾸기 전)"}.get)
     typed_key = None if has_key() else (st.text_input("Claude 콘솔 API 키", type="password", placeholder="sk-ant-...",
                                                       help="저장하지 않고 이 프로그램이 켜져 있는 동안만 씁니다. .env 파일에 적어 두면 묻지 않습니다.").strip() or None)
     ready = has_key() or bool(typed_key)
@@ -102,7 +102,7 @@ if r["triples"]:
     st.dataframe([{"번호": f"T{i}", "머리": e["h"], "관계": e["r"],
                    "꼬리": store.nodes[e["t"]].get("gist") or e["t"],
                    "장": "" if e.get("chapter") is None else "후기" if e["chapter"] == 30 else str(e["chapter"]),
-                   "누구의 말": e.get("voice", ""), "근거 인용(2판)": e.get("quote") or store.nodes[e["t"]].get("en", "")}
+                   "누구의 말": e.get("voice", ""), "근거 인용(2판)": e.get("quote") or store.nodes[e["t"]].get("ko") or store.nodes[e["t"]].get("en", "")}
                   for i, e in enumerate(r["triples"], 1)], hide_index=True, width="stretch")
 with st.expander("에이전트가 지나온 단계"):
     st.code("\n".join(r["trace"]), language=None)

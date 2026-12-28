@@ -100,6 +100,12 @@ def retrieve(g, s):
     if seeds == ["버핏"] and intent in ("case", "explore", "contrast", "ask"):
         return {**out, "missing": "질문을 좁힐 개념이나 투자 장면"}
 
+    if intent == "comment":
+        want = f"{next(n for n in seeds if g.kind(n) == 'Hexagram')} {place_of(s['question'])}"
+        head = [e for n in seeds if g.kind(n) == "Hexagram" for o, e in g.around(n, {"HAS_TEXT"}) if o == want]
+        who = [w for w in ("공자", "정이", "주희") if w in s["question"]]
+        notes = [e for e in (e for _, e in g.around(want, {"EXPLAINED_BY"})) if not who or g.nodes[e["t"]]["by"] in who]
+        return {**out, "triples": head + notes, "enough": bool(head and notes), "missing": "그 자리의 주석"}
     if intent == "where":
         edges, reached = g.spread(seeds, r, CITE)
         hit = [n for n in reached if g.kind(n) == "Chapter"]
@@ -166,7 +172,29 @@ def notes_under(g, names, limit=3):
     return out[:limit]
 
 
-PLACES = ["괘사", "단전", "대상전", "초효", "이효", "삼효", "사효", "오효", "상효", "용구"]
+PLACES = ["괘사", "단전", "대상전", "초효", "이효", "삼효", "사효", "오효", "상효", "용구", "용육"]
+
+
+def place_of(text):
+    """질문이 가리키는 자리. '초육', '구이'처럼 효의 이름으로 물어도 알아듣는다."""
+    m = re.search(r"용구|용육|대상전|괘사|(초|이|삼|사|오|상)효|초[구육]|상[구육]|[구육][이삼사오]", text)
+    if not m:
+        return "괘사"
+    w = m[0]
+    return w if w in ("용구", "용육", "대상전", "괘사") or w.endswith("효") else next(c for c in w if c not in "구육") + "효"
+
+
+def write_comment(g, s):
+    """한 자리의 경문과 공자, 정이, 주희의 풀이를 나란히 놓는다."""
+    head = next(e for e in s["triples"] if e["r"] == "HAS_TEXT")
+    t = g.nodes[head["t"]]
+    out = [f"**{head['t']}** {t['gist']}\n\n{t.get('ko', '')} ({t.get('by', '')}) [T1]"]
+    for i, e in enumerate(s["triples"], 1):
+        if e["r"] == "EXPLAINED_BY":
+            c = g.nodes[e["t"]]
+            say = f"{c['say']}. " if c.get("say") else ""
+            out.append(f"**{c['by']}** {say}{c['gist'][:300]}{'…' if len(c['gist']) > 300 else ''} [T{i}]")
+    return "\n\n".join(out)
 
 
 def write_hexagram(g, s):
@@ -178,8 +206,8 @@ def write_hexagram(g, s):
     out = [f"위 {up['t']}, 아래 {low['t']}. [T{num[id(up)]}] [T{num[id(low)]}]"]
     texts = sorted(pick("HAS_TEXT", "h"), key=lambda e: PLACES.index(g.nodes[e["t"]]["place"]))
     if texts:
-        out.append("**책이 인용한 경문**\n\n" + "\n".join(
-            f"- {g.nodes[e['t']]['place']}: {g.nodes[e['t']]['gist']} — {g.nodes[e['t']]['en']} ({chapter(e)}) [T{num[id(e)]}]" for e in texts))
+        out.append("**경문**\n\n" + "\n".join(
+            f"- {g.nodes[e['t']]['place']}: {g.nodes[e['t']]['gist']} — {g.nodes[e['t']].get('ko') or g.nodes[e['t']]['en']}{' (' + chapter(e) + ')' if chapter(e) else ''} [T{num[id(e)]}]" for e in texts))
     else:
         out.append("이 괘의 경문은 2판 1권에 인용되지 않아 짜임과 차례만 보여 드립니다.")
     ideas = [e for e in tri if e["r"] == "EXPRESSED_IN"]
@@ -194,6 +222,8 @@ def write_hexagram(g, s):
 def write_plain(g, s):
     """LLM 없이 근거만으로 쓰는 답. 삼중항에 적힌 이유와 출처를 그대로 옮긴다."""
     tri, intent, seeds = s["triples"], s["intent"], s["seeds"]
+    if intent == "comment":
+        return write_comment(g, s)
     if s.get("aside"):
         rest = write_plain(g, {**s, "aside": False, "intent": "connect"})
         return f"둘이 어떻게 갈라지는지는 이 그래프에 없습니다. 대신 이렇게 닿습니다.\n\n{rest}"
@@ -309,6 +339,8 @@ def build_agent(graph="after", llm=None):
             seeds = ideas
         if len(seeds) == 1 and g.kind(seeds[0]) == "Hexagram" and intent != "where":
             intent = "hexagram"
+        if any(g.kind(n) == "Hexagram" for n in seeds) and re.search(r"주석|풀이|공자|정이|주희|[초이삼사오상]효|초[구육]|상[구육]|[구육][이삼사오]|용[구육]", text):
+            intent = "comment"
         if len(seeds) > 1 and intent in ("explore", "case", "ask", "source"):
             intent = "connect"
         return {"seeds": seeds, "intent": intent, "radius": 1, "visited": s.get("visited", []),
@@ -388,11 +420,11 @@ def has_key():
 
 
 @lru_cache(maxsize=6)
-def get_agent(graph="after", use_llm=False, api_key=None):
+def get_agent(graph="full", use_llm=False, api_key=None):
     return build_agent(graph, make_llm(api_key) if use_llm else None)
 
 
-def ask(question, graph="after", use_llm=False, visited=(), api_key=None):
+def ask(question, graph="full", use_llm=False, visited=(), api_key=None):
     return get_agent(graph, use_llm, api_key).invoke({"question": question, "visited": list(visited)})
 
 
@@ -410,7 +442,7 @@ def check_key():
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("question", nargs="?")
-    ap.add_argument("--graph", choices=["before", "after"], default="after")
+    ap.add_argument("--graph", choices=["before", "after", "full"], default="full")
     ap.add_argument("--llm", action="store_true", help="API 키로 LLM이 답을 쓴다")
     ap.add_argument("--check-key", action="store_true", help="API 키가 통하는지 확인한다")
     a = ap.parse_args()

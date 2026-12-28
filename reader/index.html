@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>주역 64괘 주석 지도</title>
+<meta name="claude:search" content="주역 64괘를 고르면 경문과 우리말 풀이, 공자의 십익, 정이와 주희의 주석을 한 자리에서 견주어 읽는 페이지. 괘의 여섯 효를 눌러 옮겨 다니고, 뒤집은 괘와 겹치는 말, 책에서 이어진 생각을 그래프로 따라간다. 쪽빛과 주홍의 8×8 괘 판. I Ching hexagram commentary explorer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#161c2b,#e9ecf3);--mut:light-dark(#555e70,#a7b0c2);--line:light-dark(#d5d9e2,#2c364d);--blue:#1d3461;--red:light-dark(#c2331f,#ff7a63);--soft:light-dark(#f1f3f8,#182137)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Malgun Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3,.han{font-family:"Noto Serif KR","Batang",serif}h2{font-size:24px;margin:0 0 14px;line-height:1.25}h3{font-size:18px;margin:0 0 6px}
+.band{padding:clamp(24px,3.5vw,48px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.mut{color:var(--mut);font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--blue);color:#fff}.top h1{font-size:clamp(30px,4.4vw,46px);line-height:1.1;margin:0 0 8px}.top p{margin:0 0 16px;max-width:60ch;color:#d5deef}
+.g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+#find{width:100%;min-height:44px;font:16px "Noto Sans KR",sans-serif;padding:8px 14px;border:0;border-radius:3px;background:#fff;color:#161c2b;margin-bottom:12px}
+#grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px}
+#grid button{background:#2a467c;color:#fff;padding:6px 2px 4px;font-size:13px;line-height:1.2;border-radius:2px;min-height:44px}
+#grid button:hover{background:#3b5c9c}#grid button[aria-pressed=true]{background:#e8442c}#grid button.off{opacity:.22}
+#grid svg{display:block;width:60%;max-width:30px;margin:0 auto 3px}
+#now{display:grid;gap:12px}#name{font-size:clamp(30px,4vw,44px);margin:0;line-height:1.1}#sub{margin:0;color:#d5deef}
+#six{display:grid;gap:7px}#six button{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(0,1.5fr);gap:12px;align-items:center;min-height:44px;text-align:left;padding:4px 8px;border-radius:3px}
+#six button:hover{background:#2a467c}#six button[aria-pressed=true]{background:#fff;color:#161c2b}
+#six i{display:flex;gap:16%;height:13px}#six i b{flex:1;background:currentColor}#six .han{font-size:15px;line-height:1.35}
+.pick{display:flex;gap:8px;flex-wrap:wrap}.pick button{min-height:44px;padding:4px 16px;border:1px solid #7f93bd;border-radius:3px}.pick button[aria-pressed=true]{background:#fff;color:#161c2b}
+@media(max-width:860px){.g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#grid button{font-size:0;padding-top:12px}#grid svg{width:76%}}
+</style>
+<header class="top band"><div class="in"><h1>주역 64괘 주석 지도</h1><p>괘를 고르고 효를 누르면, 경문 아래로 공자의 십익과 정이, 주희의 주석이 나란히 펼쳐집니다.</p>
+<div class="g"><div><input id="find" type="search" aria-label="괘 이름, 한자, 우리말로 찾기" placeholder="찾기: 복괘, 謙, 기다림, 호랑이…"><div id="grid"></div></div>
+<div id="now"><h2 id="name" aria-live="polite">불러오는 중</h2><p id="sub"></p><div id="six"></div><div class="pick"><button data-p="괘사">괘사</button><button data-p="대상전">대상전</button><button id="prev">앞 괘</button><button id="next">다음 괘</button></div></div></div></div></header>
+<style>
+#text{font-size:clamp(24px,3vw,34px);line-height:1.45;margin:0 0 6px;font-weight:600}#ko{font-size:18px;margin:0 0 4px;max-width:60ch}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(18px,3vw,40px);margin-top:26px}
+.three section{border-top:3px solid var(--red);padding-top:12px}.three .han{font-size:17px;line-height:1.85;margin:0;overflow-wrap:anywhere}.three .say{margin:0 0 12px;padding:10px 12px;background:var(--soft);font-size:15px}
+.three summary{cursor:pointer;color:var(--red);min-height:44px;padding-top:9px;font-size:14px}
+@media(max-width:860px){.three{grid-template-columns:minmax(0,1fr);gap:26px}}
+</style>
+<main><div class="band"><div class="in"><h2 id="where"></h2><p id="text" class="han" lang="zh-Hant"></p><p id="ko"></p><p class="mut" id="by"></p><div class="three" id="notes"></div></div></div>
+<style>
+.web{background:var(--soft)}#net{width:100%;display:block}#net text{font:14px "Noto Sans KR",sans-serif;fill:var(--ink)}#net a{cursor:pointer}#net a:hover circle{stroke:var(--red);stroke-width:3}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}#ideas article{padding:0 0 16px}#ideas p{margin:0 0 4px;font-size:15px}
+#more p{margin:0 0 12px}#more .han{font-size:17px;line-height:1.8}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}footer{border-top:1px solid var(--line)}footer p{max-width:80ch;margin:0 0 8px;font-size:14px;color:var(--mut)}
+</style>
+<div class="band web"><div class="in two"><div><h2>이 괘에서 이어지는 길</h2><svg id="net" role="img" aria-label="이웃한 괘와 겹치는 말, 책 속 생각의 그래프"></svg></div>
+<div id="ideas"></div></div></div>
+<div class="band"><div class="in" id="more"></div></div></main>
+<footer class="band"><div class="in">
+<p>경문과 십익은 『周易』, 정이의 주석은 『伊川易傳』, 주희의 주석은 『周易本義』(문연각 사고전서본)입니다. 원문 전산본은 Kanseki Repository(kanripo.org)에서 가져왔습니다. 십익을 공자가 지었다는 것은 전통의 설이며, 오늘날 학계는 대체로 여러 사람이 뒤에 쓴 글로 봅니다.</p>
+<p>‘저자 번역’은 『버핏의 서재』의 번역입니다. ‘초벌 풀이’와 두 주석의 한 줄 요지는 AI(Claude)가 쓴 초안으로, 저자의 검토를 거치지 않았습니다. 요지는 괘사 주석의 앞부분을 바탕으로 했으니 원문과 함께 읽어 주세요.</p>
+<p>책은 가상 대화이며 워런 버핏, 버크셔 해서웨이와 무관합니다.</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),L=['초효','이효','삼효','사효','오효','상효'],E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let D=[],n=24,p='괘사';
+const nm=h=>`${h.n}. ${h.ko}괘(${h.hanja})`,strip=t=>t.replace(/^.{2}[：、，]/,'');
+const glyph=s=>`<svg viewBox="0 0 24 23" aria-hidden="true">${[...s].map((c,i)=>{const y=20-i*4;return c=='1'?`<rect y="${y}" width="24" height="2.4" fill="currentColor"/>`:`<rect y="${y}" width="10" height="2.4" fill="currentColor"/><rect x="14" y="${y}" width="10" height="2.4" fill="currentColor"/>`}).join('')}</svg>`;
+const REL={RESONATES_WITH:'공명',CONTRASTS_WITH:'대비',DEVELOPS:'계승과 변형',ILLUMINATES:'투자 장면'};
+const go=(a,b='괘사')=>{n=a;p=b;const i=['괘사','대상전',...L].indexOf(p);history.replaceState(null,'',`#hex-${n}${i?'-'+i:''}`);draw()};
+function note(who,sub,text,say){const t=text||'';const cut=t.length>280;return `<section><h3>${who} <span class="mut">${sub}</span></h3>${say?`<p class="say">${E(say)}.</p>`:''}${t?(cut?`<p class="han" lang="zh-Hant">${E(t.slice(0,240))}…</p><details><summary>이어서 ${t.length-240}자 더 읽기</summary><p class="han" lang="zh-Hant">${E(t.slice(240))}</p></details>`:`<p class="han" lang="zh-Hant">${E(t)}</p>`):`<p class="mut">이 자리에는 따로 단 주석이 없습니다.</p>`}</section>`}
+function draw(){
+ const h=D[n-1],T=h.text,k=h.ko_text[p];
+ document.querySelectorAll('#grid button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===n));
+ $('name').textContent=nm(h);$('sub').textContent=`위 ${h.upper.img}(${h.upper.hanja}), 아래 ${h.lower.img}(${h.lower.hanja})${h.chapter?` · 1권 ${h.chapter}장에서 읽음`:' · 하경, 2권에서 읽을 괘'}`;
+ $('six').innerHTML=[5,4,3,2,1,0].map(i=>`<button data-p="${L[i]}" aria-pressed="${p===L[i]}"><span>${L[i]}</span><i>${h.lines[i]=='1'?'<b></b>':'<b></b><b></b>'}</i><span class="han" lang="zh-Hant">${E(strip(T[L[i]]).split(/[。，]/)[0])}</span></button>`).join('');
+ document.querySelectorAll('.pick [data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p));
+ $('where').textContent=`${h.ko}괘 ${p}`;$('text').textContent=T[p];$('ko').textContent=k?k.t:'';$('by').textContent=k?(k.by==='저자'?(k.part?'저자 번역(책에 실린 일부)':'저자 번역'):'초벌 풀이'):'';
+ const extra=n<3&&p==='상효'?(n===1?'용구':'용육'):'';
+ const con=p==='괘사'?T['단전']:p==='대상전'?T['대상전']:T[p+' 소상전']+(extra?' '+T[extra]+' '+T[extra+' 소상전']:'');
+ const pull=w=>{const N=h.notes[w];const ks=p==='괘사'?['총론','괘사','단전']:p==='대상전'?['대상전']:[p,p+' 소상전',...(extra?[extra,extra+' 소상전']:[])];return ks.map(x=>N[x]).filter(Boolean).join(' ')};
+ $('notes').innerHTML=note('공자','십익 '+(p==='괘사'?'단전':p==='대상전'?'대상전':'소상전'),con)+note('정이','이천역전',pull('정이'),p==='괘사'?h.gist['정이']:'')+note('주희','주역본의',pull('주희'),p==='괘사'?h.gist['주희']:'');
+ const W=h.wings;$('more').innerHTML='<h2>십익이 이 괘에 대해 더 말한 것</h2>'+[...(T['문언전']?[['문언전',T['문언전']]]:[]),...Object.entries(W)].map(([a,b])=>`<h3>${a}</h3><p class="han" lang="zh-Hant">${E(b)}</p>`).join('');
+ const I=Object.entries(h.ideas);
+ $('ideas').innerHTML=I.length?'<h2>『버핏의 서재』에서 길어 올린 생각</h2>'+I.map(([c,ls])=>`<article><h3>${E(c)}</h3>${ls.map(l=>`<p><b>${REL[l.r]}</b> ${E(l.to)}: ${E(l.why)}. <span class="mut">${l.ch===30?'저자 후기':l.ch+'장'}, ${E(l.voice)}</span></p>`).join('')}</article>`).join('')+(h.ask.length?`<h3>책이 남긴 물음</h3>${h.ask.map(a=>`<p>${E(a)}</p>`).join('')}`:'')
+  :`<h2>${h.n>30?'2권에서 이어질 자리':'아직 이어지지 않은 자리'}</h2><p>1권의 생각과 직접 이어진 관계는 아직 없습니다. 그래프에서 이웃한 괘와 겹치는 말을 따라가 보세요.</p>`;
+ net(h);
+}
+function net(h){
+ const s=$('net'),w=Math.max(300,s.clientWidth),H=w<520?560:470;s.setAttribute('viewBox',`0 0 ${w} ${H}`);s.style.height=H+'px';
+ const A=[];const add=(m,l)=>{const x=A.find(a=>a.m===m);x?x.l.push(l):m!==h.n&&A.push({m,l:[l]})};
+ if(h.n>1)add(h.n-1,'앞');if(h.n<64)add(h.n+1,'다음');add(h.inv,'뒤집은 괘');add(h.opp,'음양 반대');h.shared.forEach(x=>add(x.n,`“${x.words.slice(0,8)}”`));
+ Object.keys(h.ideas).forEach(c=>A.push({c,l:['책 속 생각']}));
+ const cx=w/2,cy=H/2,rx=w/2-Math.min(92,w*.22),ry=H/2-52;let o='',q='';
+ A.slice(0,12).forEach((a,i,z)=>{const t=-Math.PI/2+i*2*Math.PI/z.length,x=cx+rx*Math.cos(t),y=cy+ry*Math.sin(t);
+  o+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="${a.c?'var(--red)':'var(--mut)'}" stroke-width="${a.c||a.l.some(v=>v[0]==='“')?2.5:1}"/>`;
+  const lab=a.c?[a.c.length>12?a.c.slice(0,11)+'…':a.c]:[`${D[a.m-1].ko}괘 ${D[a.m-1].hanja}`];const l2=[...new Set(a.l)].slice(0,2).join(', ');
+  q+=`<${a.c?'g':`a data-n="${a.m}" tabindex="0" role="button"`}><circle cx="${x}" cy="${y}" r="${a.c?9:13}" fill="${a.c?'var(--red)':'#1d3461'}" stroke="var(--bg)" stroke-width="2"/><text x="${x}" y="${y+30}" text-anchor="middle" font-weight="700" style="paint-order:stroke;stroke:var(--soft);stroke-width:5px">${E(lab[0])}</text><text x="${x}" y="${y+47}" text-anchor="middle" style="font-size:13px;fill:var(--mut);paint-order:stroke;stroke:var(--soft);stroke-width:5px">${E(l2)}</text></${a.c?'g':'a'}>`});
+ s.innerHTML=o+q+`<circle cx="${cx}" cy="${cy}" r="38" fill="var(--red)"/><text x="${cx}" y="${cy+8}" text-anchor="middle" style="fill:var(--bg);font:700 22px 'Noto Serif KR',serif">${E(h.hanja)}</text>`;
+}
+function route(){const m=/^#hex-(\d+)(?:-(\d))?$/.exec(location.hash);if(m&&+m[1]>=1&&+m[1]<=64){n=+m[1];p=['괘사','대상전',...L][+(m[2]||0)]||'괘사'}draw()}
+fetch('iching.json').then(r=>r.json()).then(d=>{D=d;
+ $('grid').innerHTML=D.map(h=>`<button data-n="${h.n}" aria-label="${nm(h)}">${glyph(h.lines)}${h.ko}</button>`).join('');
+ const hay=D.map(h=>[h.ko+'괘',h.hanja,h.pinyin,h.n,...Object.values(h.text),...Object.values(h.ko_text).map(x=>x.t),...Object.keys(h.ideas)].join(' ').toLowerCase());
+ $('find').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#grid button').forEach((b,i)=>b.classList.toggle('off',!!q&&!hay[i].includes(q)))});
+ $('find').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=document.querySelector('#grid button:not(.off)');b&&go(+b.dataset.n)}});
+ document.addEventListener('click',e=>{const a=e.target.closest('[data-n]'),b=e.target.closest('[data-p]');if(a){go(+a.dataset.n);if(a.closest('svg#net'))scrollTo({top:0})}else if(b)go(n,b.dataset.p)});
+ $('net').addEventListener('keydown',e=>{const a=e.target.closest('[data-n]');if(a&&e.key==='Enter')go(+a.dataset.n)});
+ $('prev').onclick=()=>go(n>1?n-1:64);$('next').onclick=()=>go(n<64?n+1:1);
+ addEventListener('hashchange',route);let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>net(D[n-1]),150)});route();
+}).catch(()=>{$('name').textContent='자료를 불러오지 못했습니다. 새로 고침해 주세요.'});
+}
+</script></body></html>
