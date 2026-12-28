@@ -2,6 +2,10 @@
 <html lang="ko"><head><meta charset="utf-8"><title>주역 64괘 주석 지도</title>
 <meta name="claude:search" content="주역 64괘를 고르면 경문과 우리말 풀이, 공자의 십익, 정이와 주희의 주석을 한 자리에서 견주어 읽는 페이지. 괘의 여섯 효를 눌러 옮겨 다니고, 뒤집은 괘와 겹치는 말, 책에서 이어진 생각을 그래프로 따라간다. 쪽빛과 주홍의 8×8 괘 판. I Ching hexagram commentary explorer.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="주역 64괘의 경문과 우리말 풀이를 공자의 십익, 정이와 주희의 주석과 나란히 읽는 지도입니다. 단전은 한글과 영문 번역을 함께 실었습니다.">
+<link rel="canonical" href="https://thewisestinvestor.com/reader/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://thewisestinvestor.com/reader/">
+<meta property="og:title" content="주역 64괘 주석 지도"><meta property="og:description" content="괘를 고르고 효를 누르면 경문 아래로 십익과 정이, 주희의 주석이 펼쳐집니다.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#161c2b,#e9ecf3);--mut:light-dark(#555e70,#a7b0c2);--line:light-dark(#d5d9e2,#2c364d);--blue:#1d3461;--red:light-dark(#c2331f,#ff7a63);--soft:light-dark(#f1f3f8,#182137)}
@@ -62,7 +66,7 @@ let D=[],n=24,p='괘사';
 const nm=h=>`${h.n}. ${h.ko}괘(${h.hanja})`,strip=t=>t.replace(/^.{2}[：、，]/,'');
 const glyph=s=>`<svg viewBox="0 0 24 23" aria-hidden="true">${[...s].map((c,i)=>{const y=20-i*4;return c=='1'?`<rect y="${y}" width="24" height="2.4" fill="currentColor"/>`:`<rect y="${y}" width="10" height="2.4" fill="currentColor"/><rect x="14" y="${y}" width="10" height="2.4" fill="currentColor"/>`}).join('')}</svg>`;
 const REL={RESONATES_WITH:'공명',CONTRASTS_WITH:'대비',DEVELOPS:'계승과 변형',ILLUMINATES:'투자 장면'};
-const go=(a,b='괘사')=>{n=a;p=b;const i=['괘사','대상전',...L].indexOf(p);history.replaceState(null,'',`#hex-${n}${i?'-'+i:''}`);draw()};
+const go=(a,b='괘사')=>{n=a;p=b;const i=['괘사','대상전',...L].indexOf(p);try{history.replaceState(null,'',`#hex-${n}${i?'-'+i:''}`)}catch(e){}draw()};
 const au=s=>E(s).replace(/&#123;|\{/g,'<u>').replace(/&#125;|\}/g,'</u>');
 const tr=t=>`<div class="tr"><p>${au(t.ko)}</p><p lang="en">${au(t.en)}</p><p class="mut">${t.ko.includes('{')?'밑줄은 책에 실린 저자 번역, 나머지는 AI 초벌 번역(저자 검토 전)':'AI 초벌 번역(저자 검토 전)'}</p></div>`;
 function note(who,sub,text,say,t2){const t=text||'';const cut=!t2&&t.length>280;return `<section><h3>${who} <span class="mut">${sub}</span></h3>${say?`<p class="say">${E(say)}.</p>`:''}${t?(cut?`<p class="han" lang="zh-Hant">${E(t.slice(0,240))}…</p><details><summary>이어서 ${t.length-240}자 더 읽기</summary><p class="han" lang="zh-Hant">${E(t.slice(240))}</p></details>`:`<p class="han" lang="zh-Hant">${E(t)}</p>`):`<p class="mut">이 자리에는 따로 단 주석이 없습니다.</p>`}${t2?tr(t2):''}</section>`}
