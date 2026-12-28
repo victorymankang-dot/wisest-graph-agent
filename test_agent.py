@@ -64,3 +64,16 @@ def test_every_suggested_question_has_an_answer():
                 asked.add(nxt)
                 assert app.invoke({"question": nxt})["triples"], nxt
     assert len(asked) > 100
+
+
+def test_reply_text_reads_blocks():
+    from agent import reply_text
+    blocks = [{"type": "thinking", "thinking": "..."}, {"type": "text", "text": "지연은 틈이다 [T1]."}]
+    assert reply_text(SimpleNamespace(content=blocks)) == "지연은 틈이다 [T1]."
+
+
+def test_bad_key_is_explained_without_leaking_the_error():
+    class Unauthorized(Exception):
+        status_code = 401
+    r = run(Q, llm=FakeLLM(error=Unauthorized("sk-ant-secret")))
+    assert "API 키가 올바르지 않습니다" in r["notice"] and "secret" not in str(r)

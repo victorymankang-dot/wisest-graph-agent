@@ -26,7 +26,24 @@ python run_checks.py                 # 확인 문항 10건
 python -m pytest -q                  # 시험
 ```
 
-API 키 없이 돌아갑니다. `OPENAI_API_KEY` 환경 변수가 있으면 LLM이 근거를 문장으로 엮고, 근거 번호가 맞지 않으면 버립니다. 키는 저장소에 올리지 마세요.
+API 키 없이도 돌아갑니다. 이때는 조회한 근거를 그대로 보여 줍니다.
+
+### Claude 콘솔 API 키로 실행하기
+
+1. [Claude 콘솔](https://platform.claude.com)에서 API 키를 만듭니다. 요금은 Claude 구독과 별도로 콘솔 크레딧에서 나갑니다.
+2. `.env.example`을 `.env`로 복사하고 `ANTHROPIC_API_KEY=` 뒤에 키를 붙여 넣습니다. `.env`는 Git에 올라가지 않습니다.
+3. 확인하고 실행합니다.
+
+```bash
+python agent.py --check-key          # 키와 모델이 통하는지 확인
+streamlit run app.py                 # 화면에서 Claude가 답을 씀
+python agent.py --llm "나비의 꿈과 생명의 약동은 어떤 길로 이어지나?"
+python run_checks.py --llm           # 확인 문항 결과: output/checks_result_claude.csv
+```
+
+Windows에서는 `run.bat`을 두 번 누르면 설치부터 화면 열기까지 이어집니다. `.env`가 없으면 화면 왼쪽 칸에 키를 넣어도 됩니다.
+
+기본 모델은 `claude-haiku-5-5`이고 `.env`의 `CLAUDE_MODEL`로 바꿀 수 있습니다. Claude는 조회한 근거만 받아 문장으로 엮으며, 근거 번호가 없거나 틀리면 그 답을 버립니다. 근거가 없는 질문에는 부르지 않습니다. 키를 넣은 채 화면을 인터넷에 공개하면 다른 사람의 사용료도 청구되니 주의하세요.
 
 그래프를 다시 만들 때만 책 원고 저장소가 필요합니다.
 

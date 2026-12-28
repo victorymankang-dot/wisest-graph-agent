@@ -1,9 +1,7 @@
 """데모 화면:  streamlit run app.py"""
-import os
-
 import streamlit as st
 
-from agent import CHAT_MODEL, STARTERS, ask, get_agent
+from agent import CLAUDE_MODEL, STARTERS, ask, get_agent, has_key
 from graph_store import KO, LINEAGE
 from visualize import EDGE, NODE, network_html
 
@@ -24,9 +22,11 @@ S.setdefault("ask", None)
 with st.sidebar:
     st.header("설정")
     graph = st.radio("그래프", ["after", "before"], format_func={"after": "사유 그래프 (바꾼 뒤)", "before": "찾아보기 그래프 (바꾸기 전)"}.get)
-    has_key = bool(os.environ.get("OPENAI_API_KEY"))
-    use_llm = st.toggle("LLM으로 답 쓰기", value=has_key, disabled=not has_key,
-                        help=f"OPENAI_API_KEY가 있으면 {CHAT_MODEL} 모델이 근거를 문장으로 엮습니다. 없으면 근거를 그대로 보여 줍니다.")
+    typed_key = None if has_key() else (st.text_input("Claude 콘솔 API 키", type="password", placeholder="sk-ant-...",
+                                                      help="저장하지 않고 이 프로그램이 켜져 있는 동안만 씁니다. .env 파일에 적어 두면 묻지 않습니다.").strip() or None)
+    ready = has_key() or bool(typed_key)
+    use_llm = st.toggle("Claude로 답 쓰기", value=ready, disabled=not ready, key=f"llm_{ready}",
+                        help=f"{CLAUDE_MODEL} 모델이 조회한 근거를 문장으로 엮습니다. 끄면 근거를 그대로 보여 줍니다.")
     if S.log:
         st.header("걸어온 길")
         for i, r in enumerate(S.log, 1):
@@ -53,7 +53,7 @@ with st.form("q", clear_on_submit=True, border=False):
 
 if S.ask:
     been = [n for r in S.log for n in [*r["seeds"], *r["path"]]]
-    S.log.append({**ask(S.ask, graph, use_llm, been), "graph": graph})
+    S.log.append({**ask(S.ask, graph, use_llm, been, typed_key), "graph": graph})
     S.ask = None
     st.rerun()
 
@@ -77,6 +77,8 @@ with left:
     text = r["answer"]
     if len(r["path"]) > 1 and text.startswith(" → ".join(r["path"])):
         text = text[len(" → ".join(r["path"])):].strip()      # 길은 위에 그렸으므로 되풀이하지 않는다
+    if r.get("notice"):
+        st.warning(f"{r['notice']} 조회한 근거를 그대로 보여 드립니다.")
     st.markdown(text.replace("딛고 선 각주\n", "**딛고 선 각주**\n\n"))
     if r["reflect"]:
         st.info(f"**책이 남긴 물음**\n\n{r['reflect']}")

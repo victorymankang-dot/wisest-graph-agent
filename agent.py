@@ -1,21 +1,26 @@
 """서재의 길잡이: 책의 사유 그래프를 걸으며 답하고, 다음에 물을 것을 건네는 LangGraph 에이전트.
 
   python agent.py "베르그송의 지연은 버핏의 어떤 투자 태도와 이어지나?"
+  python agent.py --llm "..."                 # Claude 가 근거를 문장으로 엮는다(.env 의 ANTHROPIC_API_KEY)
   python agent.py --graph before "..."        # 스키마를 바꾸기 전 그래프로 묻기
 """
 import argparse
 import os
 import re
 from functools import lru_cache
+from pathlib import Path
 from typing import Any, List, TypedDict
 
+from dotenv import load_dotenv
 from langgraph.graph import END, START, StateGraph
 
 from graph_store import BOOK_OF_CHANGES, CITE, IDEA, KO, LINEAGE, GraphStore
 
 NO_EVIDENCE = "이 그래프에는 답할 근거가 없습니다."
 MAX_RADIUS = 3
-CHAT_MODEL = os.environ.get("CHAT_MODEL", "gpt-5.6-luna")
+load_dotenv(Path(__file__).parent / ".env")      # 키는 저장소에 올리지 않는 .env 에 둔다
+CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5")
+OPENAI_MODEL = os.environ.get("CHAT_MODEL", "gpt-5.6-luna")
 STARTERS = ["베르그송의 지연은 버핏의 어떤 투자 태도와 이어지나?", "나비의 꿈과 생명의 약동은 어떤 길로 이어지나?",
             "베르그송과 주역의 차이는?"]
 INTENTS = [   # 위에서부터 먼저 맞는 것을 고른다
@@ -44,6 +49,7 @@ class State(TypedDict, total=False):
     reflect: str            # 책이 남긴 물음(독자가 스스로 생각할 것)
     next_questions: List[str]
     writer: str             # 답을 쓴 쪽: 틀 또는 LLM
+    notice: str             # LLM을 쓰려 했으나 쓰지 못한 이유
     trace: List[str]
 
 
@@ -245,6 +251,23 @@ def evidence_text(g, tri):
     return "\n".join(rows)
 
 
+def reply_text(msg):
+    """모델에 따라 답이 글 하나로도, 조각 목록으로도 온다. 글 조각만 모은다."""
+    c = msg.content
+    return c if isinstance(c, str) else "".join(b if isinstance(b, str) else b.get("text", "") for b in c
+                                                if isinstance(b, str) or b.get("type") == "text")
+
+
+def explain(err):
+    """API 오류를 고칠 수 있는 말로 바꾼다. 오류 원문은 화면에 내보내지 않는다."""
+    code = getattr(err, "status_code", None)
+    if code == 400 and "credit" in str(err).lower():
+        return "Claude 콘솔의 크레딧이 부족합니다. 결제 화면에서 충전해 주세요."
+    return {401: "API 키가 올바르지 않습니다. 콘솔에서 키를 다시 확인해 주세요.", 403: "이 키에는 모델을 쓸 권한이 없습니다.",
+            404: f"모델 이름({CLAUDE_MODEL})을 찾지 못했습니다. CLAUDE_MODEL 값을 확인해 주세요.",
+            429: "호출 한도를 넘었습니다. 잠시 뒤 다시 시도해 주세요."}.get(code, f"LLM을 부르지 못했습니다({type(err).__name__}). 네트워크를 확인해 주세요.")
+
+
 def tags_ok(text, n):
     """LLM이 붙인 근거 번호가 실제로 건넨 근거인지 본다."""
     used = [int(x) for x in re.findall(r"T(\d+)", text)]
@@ -301,21 +324,23 @@ def build_agent(graph="after", llm=None):
     def no_evidence(s: State):
         why = "질문에서 책의 사상가, 저작, 개념, 투자 장면을 찾지 못했습니다." if not s["seeds"] else \
               f"{', '.join(q(x) for x in s['seeds'])}{josa(s['seeds'][-1], '은/는')} 찾았지만 {s['missing']}{josa(s['missing'], '이/가')} 없습니다."
-        return {"answer": f"{NO_EVIDENCE} {why}", "triples": [], "path": [], "writer": "답하지 않음",
+        return {"answer": f"{NO_EVIDENCE} {why}", "triples": [], "path": [], "writer": "답하지 않음", "notice": "",
                 "reflect": "", "next_questions": STARTERS, "trace": s["trace"] + ["no_evidence: LLM을 부르지 않음"]}
 
     def compose(s: State):
-        text, writer, note = write_plain(g, s), "틀", "compose: 근거를 그대로 옮김"
+        text, writer, note, notice = write_plain(g, s), "틀", "compose: 근거를 그대로 옮김", ""
         if llm is not None:
             try:
-                draft = llm.invoke(PROMPT.format(evidence=evidence_text(g, s["triples"]), question=s["question"])).content
+                draft = reply_text(llm.invoke(PROMPT.format(evidence=evidence_text(g, s["triples"]), question=s["question"])))
                 if tags_ok(draft, min(20, len(s["triples"]))):
                     text, writer, note = draft, "LLM", "compose: LLM이 쓰고 근거 번호를 확인함"
                 else:
+                    notice = "LLM 답의 근거 번호가 맞지 않아 쓰지 않았습니다."
                     note = "compose: LLM 답의 근거 번호가 맞지 않아 틀로 되돌림"
             except Exception as err:   # 키나 네트워크 문제로 화면이 멈추지 않게 한다
+                notice = explain(err)
                 note = f"compose: LLM 호출 실패({type(err).__name__}), 틀로 되돌림"
-        return {"answer": text, "writer": writer, "trace": s["trace"] + [note]}
+        return {"answer": text, "writer": writer, "notice": notice, "trace": s["trace"] + [note]}
 
     def guide(s: State):
         names = [*s["seeds"], *s["path"], *(x for e in s["triples"][:6] for x in (e["h"], e["t"]))]
@@ -345,31 +370,59 @@ def build_agent(graph="after", llm=None):
     return app
 
 
-def default_llm():
-    """OPENAI_API_KEY 가 있으면 LLM으로 답을 쓴다. 없으면 None 이고, 에이전트는 틀로 답한다."""
-    if not os.environ.get("OPENAI_API_KEY"):
-        return None
-    from langchain_openai import ChatOpenAI
-    return ChatOpenAI(model=CHAT_MODEL, temperature=0, timeout=60, max_retries=2)
+def make_llm(api_key=None):
+    """Claude 콘솔 키(ANTHROPIC_API_KEY)를 먼저 쓰고, 없으면 OPENAI_API_KEY 를 쓴다. 둘 다 없으면 None."""
+    key = api_key or os.environ.get("ANTHROPIC_API_KEY")
+    if key:
+        from langchain_anthropic import ChatAnthropic
+        # 최신 Claude 모델은 temperature 를 받지 않으므로 넣지 않는다
+        return ChatAnthropic(model=CLAUDE_MODEL, api_key=key, max_tokens=4000, timeout=60, max_retries=2)
+    if os.environ.get("OPENAI_API_KEY"):
+        from langchain_openai import ChatOpenAI
+        return ChatOpenAI(model=OPENAI_MODEL, timeout=60, max_retries=2)
+    return None
 
 
-@lru_cache(maxsize=4)
-def get_agent(graph="after", use_llm=False):
-    return build_agent(graph, default_llm() if use_llm else None)
+def has_key():
+    return bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("OPENAI_API_KEY"))
 
 
-def ask(question, graph="after", use_llm=False, visited=()):
-    return get_agent(graph, use_llm).invoke({"question": question, "visited": list(visited)})
+@lru_cache(maxsize=6)
+def get_agent(graph="after", use_llm=False, api_key=None):
+    return build_agent(graph, make_llm(api_key) if use_llm else None)
+
+
+def ask(question, graph="after", use_llm=False, visited=(), api_key=None):
+    return get_agent(graph, use_llm, api_key).invoke({"question": question, "visited": list(visited)})
+
+
+def check_key():
+    """키와 모델이 통하는지 짧게 한 번 불러 본다."""
+    llm = make_llm()
+    if llm is None:
+        return "키가 없습니다. .env.example 을 .env 로 복사하고 ANTHROPIC_API_KEY 를 적어 주세요."
+    try:
+        return f"연결됐습니다. 모델: {getattr(llm, 'model', None) or llm.model_name} / 응답: {reply_text(llm.invoke('한 단어로 인사해 줘.'))[:40]}"
+    except Exception as err:
+        return explain(err)
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("question")
+    ap.add_argument("question", nargs="?")
     ap.add_argument("--graph", choices=["before", "after"], default="after")
-    ap.add_argument("--llm", action="store_true", help="OPENAI_API_KEY 로 답을 쓴다")
+    ap.add_argument("--llm", action="store_true", help="API 키로 LLM이 답을 쓴다")
+    ap.add_argument("--check-key", action="store_true", help="API 키가 통하는지 확인한다")
     a = ap.parse_args()
+    if a.check_key:
+        raise SystemExit(print(check_key()))
+    if not a.question:
+        ap.error("질문을 적어 주세요")
+    if a.llm and not has_key():
+        ap.error("ANTHROPIC_API_KEY 가 없습니다. .env 파일을 확인해 주세요")
     r = ask(a.question, a.graph, a.llm)
     print(r["answer"])
+    print(f"\n[답을 쓴 쪽: {r['writer']}] {r['notice']}".rstrip())
     if r["reflect"]:
         print("\n스스로 생각해 볼 물음:", r["reflect"])
     for x in r["next_questions"]:
