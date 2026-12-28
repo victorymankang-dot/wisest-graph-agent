@@ -26,7 +26,7 @@ STARTERS = ["베르그송의 지연은 버핏의 어떤 투자 태도와 이어�
 INTENTS = [   # 위에서부터 먼저 맞는 것을 고른다
     ("where", r"(어느|몇|무슨)\s*장(에|을|이|은|\?|$)|장은\s*어디|장이\s*어디"),
     ("influence", r"영향|배경|맥락|계보|스승|제자|비판(했|한)|응답"),
-    ("contrast", r"차이|다른가|다르|달라|대립|반대|갈라|비판"),
+    ("contrast", r"차이|다른가|다르|(?<![해어아여려]\s)(?<!해)달라|대립|반대|갈라|비판"),
     ("ask", r"더\s*깊이|파고|물어야|물음|토론"),
     ("source", r"각주|출처|원전|근거|인용"),
     ("wrote", r"저작|쓴\s*책|무슨\s*책|어떤\s*책"),
@@ -44,7 +44,8 @@ class State(TypedDict, total=False):
     path: List[str]         # 두 노드를 잇는 길
     enough: bool            # 질문이 요구한 것이 근거에 있는가
     missing: str            # 없다면 무엇이 없는가
-    aside: bool             # 차이를 물었지만 이어지는 길만 찾은 경우
+    aside: str              # 물은 관계는 없어 가까운 근거로 대신한 경우, 없는 것의 이름
+    unknown: List[str]      # 질문에 나왔지만 그래프에 없는 이름
     answer: str
     reflect: str            # 책이 남긴 물음(독자가 스스로 생각할 것)
     next_questions: List[str]
@@ -91,12 +92,39 @@ def chapter_order(n):
     return 30 if n == "저자 후기" else int(re.match(r"\d+", n)[0])
 
 
+def direction(text):
+    """영향의 방향. 시작 노드가 받은 쪽이면 t, 준 쪽이면 h, 가리지 않으면 빈 글."""
+    give = r"영향을\s*(준|주|줬|미친|미치|미쳤|끼친|끼치|끼쳤)"
+    if re.search(rf"(누구|누가\s*아니라\s*누구|어떤\s*\S+)(에게|한테)\s*{give}", text):
+        return "h"
+    if re.search(rf"(에게|한테)\s*{give}|영향을\s*받", text) and not re.search(r"(에게|한테)서?\s*영향을\s*받은", text):
+        return "t"
+    if re.search(rf"(에게서|에게|한테서|한테)\s*영향을\s*받은|(이|가|은|는)\s*{give}", text):
+        return "h"
+    return ""
+
+
+PAIR = re.compile(r"([가-힣A-Za-z]{2,}?)(?:이랑|랑|하고|과|와)\s+([가-힣A-Za-z]{2,})")
+NOT_NAMES = r"(무엇|무슨|어떤|어느|누구|어떻게|함께|같은|같이|다른|다르|달라|이것|저것|그것|서로|책|이\s|차이|관계|버핏|이어|닿|비교)"
+
+
+def unknown_names(text, taken):
+    """'갑과 을'에서 한쪽만 아는 이름이면 모르는 쪽을 돌려준다. 그 밖의 자리에 나온 낯선 이름은 알아채지 못한다."""
+    free = lambda m, i: all(m.end(i) <= a or m.start(i) >= b for a, b in taken)
+    out = []
+    for m in PAIR.finditer(text):
+        lone = [i for i in (1, 2) if free(m, i)]
+        if len(lone) == 1 and not re.match(NOT_NAMES, m[lone[0]]):
+            out.append(re.sub(r"(의|은|는|이|가|을|를)$", "", m[lone[0]]) if lone[0] == 2 else m[1])
+    return out
+
+
 # ── 조회 ────────────────────────────────────────────────────────────
 
 def retrieve(g, s):
     """의도에 맞는 관계만 따라 근거를 모으고, 요구한 것이 있는지 본다."""
     seeds, intent, r = s["seeds"], s["intent"], s["radius"]
-    out = dict(triples=[], path=[], enough=False, missing="", aside=False)
+    out = dict(triples=[], path=[], enough=False, missing="", aside="")
     if seeds == ["버핏"] and intent in ("case", "explore", "contrast", "ask"):
         return {**out, "missing": "질문을 좁힐 개념이나 투자 장면"}
 
@@ -114,6 +142,10 @@ def retrieve(g, s):
     elif intent == "connect":
         for a, b in zip(seeds, seeds[1:]):
             p = g.path(a, b, max_hops=r + 2)
+            if p and r < MAX_RADIUS and not all(e["r"] in IDEA for e in p):   # 더 길어도 모든 단계에 이유가 있으면 그 길
+                full = g.path(a, b, max_hops=MAX_RADIUS + 2)
+                if all(e["r"] in IDEA for e in full) and g.cost(full, a, b) < g.cost(p, a, b):
+                    p = full
             if p:
                 walk = [a]
                 for e in p:
@@ -127,24 +159,35 @@ def retrieve(g, s):
         out["missing"] = "두 항목이 갈라지는 관계(CONTRASTS_WITH)"
         if not out["triples"] and r == MAX_RADIUS:   # 차이가 적혀 있지 않으면 이어지는 길이라도 보여 준다
             alt = retrieve(g, {**s, "intent": "connect"})
-            out |= {k: alt[k] for k in ("triples", "path")} | {"aside": True}
+            out |= {k: alt[k] for k in ("triples", "path")} | {"aside": "둘이 어떻게 갈라지는지"}
         out["enough"] = bool(out["triples"])
     else:
         want = {"contrast": {"CONTRASTS_WITH"}, "influence": LINEAGE, "hexagram": BOOK_OF_CHANGES | {"EXPRESSED_IN", "READS"}, "case": {"ILLUMINATES"},
                 "ask": {"ABOUT"}, "wrote": {"WROTE"}, "source": {"GROUNDED_IN", "FROM_WORK", "CITES"},
                 "explore": IDEA}[intent]
-        through = {"HOLDS"} if intent in ("contrast", "case", "ask", "explore", "source") else set()
-        edges, _ = g.spread(seeds, r, want | through)
+        # 사상가는 그가 제시한 개념까지만 넓힌다. 개념에서 같은 사상가의 다른 개념으로는 건너가지 않는다
+        core = {x for n in seeds for x in g.ideas_of(n)}
+        if intent in ("contrast", "case", "ask", "explore"):
+            edges = list({id(e): e for n in sorted(core) for _, e in g.around(n, want)}.values())
+        elif intent == "source":
+            edges = [e for n in sorted(core) for _, e in g.around(n, want) if e["r"] != "GROUNDED_IN" or e["h"] == n]
+            if r > 1:
+                edges += [e for p in dict.fromkeys(e["t"] for e in edges if e["r"] == "GROUNDED_IN") for _, e in g.around(p, {"FROM_WORK"})]
+        else:
+            edges, _ = g.spread(seeds, r, want)
         out["triples"] = [e for e in edges if e["r"] in want]
         if intent == "hexagram":                        # 경문에 닿은 개념까지 한 걸음 더 간다
             texts = [e["t"] for e in edges if e["r"] == "HAS_TEXT"]
             out["triples"] += [e for t in texts for _, e in g.around(t, {"EXPRESSED_IN"})]
             out["triples"] = out["triples"] if any(e["r"] in BOOK_OF_CHANGES for e in edges) else []
-        if intent == "influence" and re.search(r"(에게|한테)\s*영향을\s*(준|미친|끼친)", s["question"]):
-            out["triples"] = [e for e in out["triples"] if e["r"] in ("INFLUENCED", "TAUGHT") and e["t"] in seeds]
+        if intent == "influence" and (side := direction(s["question"])):
+            out["triples"] = [e for e in out["triples"] if e["r"] in ("INFLUENCED", "TAUGHT") and e[side] in seeds]
         if intent == "explore" and not out["triples"] and r > 1:
             edges, _ = g.spread(seeds, 1, CITE)
             out["triples"] = edges
+        if intent in ("contrast", "ask", "case") and not out["triples"] and r == MAX_RADIUS:
+            near = list({id(e): e for n in sorted(core) for _, e in g.around(n, IDEA)}.values())
+            out |= {"triples": near, "aside": {"contrast": "무엇과 갈라지는지", "ask": "책이 남긴 물음", "case": "이어진 투자 장면"}[intent] if near else ""}
         out["enough"] = bool(out["triples"])
         out["missing"] = f"질문이 요구한 관계({', '.join(sorted(want))})"
     if any(e["r"] in IDEA for e in out["triples"]):     # 해석이 딛고 선 각주를 근거에 함께 담는다
@@ -195,10 +238,21 @@ def write_plain(g, s):
     """LLM 없이 근거만으로 쓰는 답. 삼중항에 적힌 이유와 출처를 그대로 옮긴다."""
     tri, intent, seeds = s["triples"], s["intent"], s["seeds"]
     if s.get("aside"):
-        rest = write_plain(g, {**s, "aside": False, "intent": "connect"})
-        return f"둘이 어떻게 갈라지는지는 이 그래프에 없습니다. 대신 이렇게 닿습니다.\n\n{rest}"
+        rest = write_plain(g, {**s, "aside": "", "intent": "connect" if s["path"] else "explore"})
+        what = s["aside"]
+        lead = "대신 이렇게 닿습니다." if s["path"] else f"대신 {q(seeds[0])}에 직접 이어진 관계입니다."
+        return f"{what}{josa(what, '은/는')} 이 그래프에 없습니다. {lead}\n\n{rest}"
     if intent == "where":
-        return f"{q(seeds[0])}{josa(seeds[0], '을/를')} 다루는 곳은 {', '.join(s['path'])}입니다."
+        rows = []
+        for n in seeds:                                 # 대상마다 따로 찾는다. 합치면 남의 장이 섞인다
+            for rad in range(1, MAX_RADIUS + 1):
+                one = retrieve(g, {**s, "seeds": [n], "radius": rad})
+                if one["enough"]:
+                    break
+            rows.append(f"{q(n)}{josa(n, '을/를')} 다루며 근거가 연결된 곳은 {', '.join(one['path'])}입니다." if one["enough"]
+                        else f"{q(n)}에 근거가 연결된 장은 찾지 못했습니다.")
+        tail = "\n\n이름만 스치듯 나오는 장은 빠져 있을 수 있습니다." if g.name == "after" else ""
+        return "\n".join(rows) + tail
     if intent == "connect" and not any(e["r"] in IDEA for e in tri):
         mids = [n for n in s["path"] if n not in seeds]
         return (f"{' → '.join(s['path'])}\n\n{', '.join(q(m) for m in mids)}{josa(mids[-1], '을/를')} 거쳐 닿기는 하지만, "
@@ -208,7 +262,9 @@ def write_plain(g, s):
         return "책이 답하지 않고 남겨 둔 물음입니다.\n\n" + "\n".join(
             f"- {x} ({chapter(next(e for e in tri if e['h'] == x))}) [T{next(i for i, e in enumerate(tri, 1) if e['h'] == x)}]" for x in qs[:4])
     if intent == "wrote":
-        return f"이 책이 인용한 {q(seeds[0])}의 저작은 {', '.join(e['t'] for e in tri)}입니다."
+        by = {n: [e["t"] for e in tri if e["h"] == n] for n in seeds}
+        return "\n".join(f"이 책이 인용한 {q(n)}의 저작은 {', '.join(w)}입니다." if w else f"이 책이 인용한 {q(n)}의 저작은 찾지 못했습니다."
+                         for n, w in by.items()) if any(by.values()) else f"{', '.join(q(e['t']) for e in tri)}의 지은이는 {', '.join(dict.fromkeys(e['h'] for e in tri))}입니다."
     if intent == "influence":
         name = {"INFLUENCED": "영향", "STUDIED": "재해석", "CRITICIZED": "비판", "TAUGHT": "가르침", "RESPONDED_TO": "응답", "WORKED_WITH": "공저"}
         return "\n".join(f"- **{e['h']} → {e['t']} ({name[e['r']]})** {e['why']}. ({origin(e)}) [T{i}]" for i, e in enumerate(tri[:12], 1))
@@ -235,7 +291,7 @@ PROMPT = """너는 철학 독서를 돕는 길잡이다. 아래 근거만 써서
 3. 'Claude 답변'은 책 속 해석이고 '각주'는 저자의 조사이며 '위키백과'는 바깥 자료다. 해석을 원전의 주장처럼 쓰지 마라.
 4. 네 문장 안으로 쓰고, 단정하기보다 왜 그렇게 읽히는지를 설명하라.
 
-근거:
+{state}근거:
 {evidence}
 
 질문: {question}
@@ -274,6 +330,24 @@ def tags_ok(text, n):
     return bool(used) and all(1 <= x <= n for x in used)
 
 
+def draft_problem(g, text, tri, question):
+    """LLM 답을 문장마다 근거와 맞춰 보고, 걸리는 것이 있으면 그 까닭을 돌려준다. 뜻이 맞는지까지는 보지 못한다."""
+    rows = tri[:20]
+    if not tags_ok(text, len(rows)):
+        return "근거 번호가 맞지 않아"
+    for part in re.split(r"(?<=[.?!])\s+(?!\[T)|\n+", text.strip()):
+        if re.search(r"[가-힣]", part) and not re.search(r"\[T\d+", part):
+            return "근거 번호가 없는 문장이 있어"
+    source = evidence_text(g, rows) + question
+    known = set(g.find(source))
+    if any(g.kind(n) in ("Thinker", "Work") and n not in known for n in g.find(text)):
+        return "근거에 없는 인물이나 저작이 나와"
+    bare = re.sub(r"\[?T\d+\]?", "", text)
+    if set(re.findall(r"\d+", bare)) - set(re.findall(r"\d+", re.sub(r"\[T\d+\]", "", source))):
+        return "근거에 없는 숫자가 나와"
+    return ""
+
+
 def suggest(g, s, limit=3):
     """아직 가 보지 않은 이웃으로 다음 질문을 만든다. 그래프에 답이 있는 질문만 낸다."""
     been = set(s.get("visited", [])) | set(s["seeds"]) | set(s["path"])
@@ -302,8 +376,9 @@ def build_agent(graph="after", llm=None):
 
     def understand(s: State):
         text = s["question"]
-        seeds = g.find(text)
         intent = next((k for k, p in INTENTS if re.search(p, text)), "explore")
+        seeds, taken = g.scan(text, "Thinker" if intent == "influence" else None)
+        unknown = unknown_names(text, taken) if seeds else []
         ideas = [n for n in seeds if n != "버핏"]
         if ideas:                      # '버핏'은 모든 장에 나오는 허브라 다른 단서가 있으면 뺀다
             seeds = ideas
@@ -311,8 +386,8 @@ def build_agent(graph="after", llm=None):
             intent = "hexagram"
         if len(seeds) > 1 and intent in ("explore", "case", "ask", "source"):
             intent = "connect"
-        return {"seeds": seeds, "intent": intent, "radius": 1, "visited": s.get("visited", []),
-                "triples": [], "path": [], "trace": [f"understand: 의도={intent}, 시작 노드={seeds}"]}
+        return {"seeds": seeds, "intent": intent, "radius": 1, "unknown": unknown, "visited": s.get("visited", []),
+                "triples": [], "path": [], "trace": [f"understand: 의도={intent}, 시작 노드={seeds}" + (f", 모르는 이름={unknown}" if unknown else "")]}
 
     def look(s: State):
         out = retrieve(g, s)
@@ -331,15 +406,22 @@ def build_agent(graph="after", llm=None):
         text, writer, note, notice = write_plain(g, s), "틀", "compose: 근거를 그대로 옮김", ""
         if llm is not None:
             try:
-                draft = reply_text(llm.invoke(PROMPT.format(evidence=evidence_text(g, s["triples"]), question=s["question"])))
-                if tags_ok(draft, min(20, len(s["triples"]))):
-                    text, writer, note = draft, "LLM", "compose: LLM이 쓰고 근거 번호를 확인함"
+                gap = [f"물은 것({s['aside']})은 근거에 없다. 먼저 그렇다고 밝히고 아래는 가까운 관계로만 소개하라."] if s["aside"] else []
+                gap += [f"{', '.join(s['unknown'])}에 관한 근거는 없다. 그에 대해 쓰지 마라."] if s["unknown"] else []
+                draft = reply_text(llm.invoke(PROMPT.format(state="조회 상태: " + " ".join(gap) + "\n\n" if gap else "",
+                                                            evidence=evidence_text(g, s["triples"]), question=s["question"])))
+                if re.match(r"\W*근거가\s*부족", draft):
+                    notice, note = "Claude는 이 근거만으로는 답하기에 부족하다고 보았습니다.", "compose: LLM이 근거 부족으로 답함"
+                elif why := draft_problem(g, draft, s["triples"], s["question"]):
+                    notice, note = f"LLM 답에 {why} 쓰지 않았습니다.", f"compose: LLM 답에 {why} 틀로 되돌림"
                 else:
-                    notice = "LLM 답의 근거 번호가 맞지 않아 쓰지 않았습니다."
-                    note = "compose: LLM 답의 근거 번호가 맞지 않아 틀로 되돌림"
+                    text, writer, note = draft, "LLM", "compose: LLM이 쓰고 문장마다 근거를 확인함"
             except Exception as err:   # 키나 네트워크 문제로 화면이 멈추지 않게 한다
                 notice = explain(err)
                 note = f"compose: LLM 호출 실패({type(err).__name__}), 틀로 되돌림"
+        if s["unknown"]:
+            miss = ", ".join(q(x) for x in s["unknown"])
+            text = f"{miss}{josa(s['unknown'][-1], '은/는')} 이 그래프에 없어, 찾은 쪽만 보여 드립니다.\n\n{text}"
         return {"answer": text, "writer": writer, "notice": notice, "trace": s["trace"] + [note]}
 
     def guide(s: State):

@@ -77,3 +77,54 @@ def test_bad_key_is_explained_without_leaking_the_error():
         status_code = 401
     r = run(Q, llm=FakeLLM(error=Unauthorized("sk-ant-secret")))
     assert "API 키가 올바르지 않습니다" in r["notice"] and "secret" not in str(r)
+
+
+# ── 이슈 #1 에서 찾은 오류가 되살아나지 않는지 ──
+
+def core(r):
+    return [e for e in r["triples"] if e["r"] != "GROUNDED_IN"]
+
+
+def test_evidence_always_touches_the_concept_asked_about():
+    app = build_agent("after")
+    for n, d in app.store.nodes.items():
+        if d["type"] == "Concept":
+            for ask_for in ("무엇과 다른가?", "더 깊이 파고들려면?", "어떤 투자 장면과 이어지나?"):
+                r = app.invoke({"question": f"‘{n}’ {ask_for}"})
+                assert all({e["h"], e["t"]} & set(r["seeds"]) for e in core(r)), (n, ask_for)
+
+
+def test_missing_relation_is_said_before_showing_neighbours():
+    assert run("지연은 무엇과 다른가?")["answer"].startswith("무엇과 갈라지는지는 이 그래프에 없습니다")
+
+
+def test_unknown_name_in_a_pair_is_reported():
+    assert "‘비트겐슈타인’은 이 그래프에 없어" in run("비트겐슈타인과 스피노자의 차이는?")["answer"]
+    assert not run("나비의 꿈과 생명의 약동은 어떤 길로 이어지나?")["unknown"]
+
+
+def test_llm_answer_is_checked_sentence_by_sentence():
+    for text in ("지연은 틈이다. 그래서 기다린다 [T1].", "니체가 그렇게 말했다 [T1].", "1999년에 나온 말이다 [T1]."):
+        assert run(Q, llm=FakeLLM(text))["writer"] == "틀", text
+    assert "부족하다고" in run(Q, llm=FakeLLM("근거가 부족합니다"))["notice"]
+
+
+def test_llm_is_told_when_the_asked_relation_is_missing():
+    llm = FakeLLM("지연은 틈이다 [T1].")
+    run("지연은 무엇과 다른가?", llm=llm)
+    assert "무엇과 갈라지는지" in llm.calls[0]
+
+
+def test_each_name_gets_its_own_chapters():
+    kant = next(x for x in run("니체와 칸트는 몇 장에 나오나?")["answer"].splitlines() if x.startswith("‘칸트’"))
+    assert "8장" in kant and "26장" not in kant
+
+
+def test_influence_picks_the_thinker_and_the_direction():
+    assert [e["t"] for e in run("멍거는 누구에게 영향을 주었나?")["triples"]] == ["버핏"]
+    assert all(e["h"] == "스피노자" for e in run("스피노자가 영향을 준 사람은?")["triples"])
+    assert [e["h"] for e in run("스피노자는 누구에게서 영향을 받았나?")["triples"]] == ["데카르트"]
+
+
+def test_a_request_is_not_a_contrast():
+    assert run("지연을 설명해 달라")["intent"] == "explore" and run("니체랑 들뢰즈는 어떻게 달라?")["intent"] == "contrast"

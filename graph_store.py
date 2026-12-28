@@ -54,11 +54,16 @@ class GraphStore:
     def kind(self, n):
         return self.nodes[n]["type"]
 
-    def find(self, text):
+    def find(self, text, prefer=None):
         """질문에서 노드를 찾는다. 긴 이름이 자리를 먼저 차지하고, '베르그송의 지연'처럼
-        사상가가 개념을 꾸미면 더 구체적인 개념만 남긴다."""
+        사상가가 개념을 꾸미면 더 구체적인 개념만 남긴다. prefer 종류는 길이가 같을 때 먼저 잡는다."""
+        return self.scan(text, prefer)[0]
+
+    def scan(self, text, prefer=None):
+        """찾은 노드와, 질문에서 이름이 차지한 자리."""
         taken, hits = [], []
-        for _, pat, n in self.names:
+        names = sorted(self.names, key=lambda x: (-x[0], self.kind(x[2]) != prefer)) if prefer else self.names
+        for _, pat, n in names:
             for m in pat.finditer(text):
                 if all(m.end() <= a or m.start() >= b for a, b in taken):
                     taken.append(m.span())
@@ -70,7 +75,15 @@ class GraphStore:
             modifies = nxt and self.kind(n) == "Thinker" and re.fullmatch(r"(의|에서|에게서)\s*['‘\"“『]?", text[end:nxt[0]])
             if not modifies and n not in out:
                 out.append(n)
-        return out
+        return out, taken
+
+    def cost(self, edges, a, b):
+        """경로 비용. path 가 고를 때 쓰는 셈과 같다."""
+        total, x = 0.0, a
+        for e in edges:
+            x = e["t"] if e["h"] == x else e["h"]
+            total += COST[e["r"]] + (0 if x == b else 0.25 * math.log(1 + len(self.adj[x])))
+        return total
 
     def around(self, node, rels=None):
         return [(o, e) for o, e in self.adj[node] if rels is None or e["r"] in rels]
