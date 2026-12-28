@@ -178,6 +178,9 @@ def main():
         h["chapter"] = 14 + (n - 1) // 2 if n <= 30 else None
         h["ask"] = ask.get(h["chapter"], [])
     (ROOT / "reader").mkdir(exist_ok=True)
+    from tuan import load
+    for h in hexes:
+        h["tuan"] = load()[h["n"]]
     (ROOT / "reader/iching.json").write_text("[\n" + ",\n".join(json.dumps(h, ensure_ascii=False, separators=(",", ":")) for h in hexes) + "\n]", encoding="utf-8")
     out = ROOT / "vol2"
     out.mkdir(exist_ok=True)

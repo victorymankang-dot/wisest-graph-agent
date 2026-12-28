@@ -37,6 +37,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}:focus
 #text{font-size:clamp(24px,3vw,34px);line-height:1.45;margin:0 0 6px;font-weight:600}#ko{font-size:18px;margin:0 0 4px;max-width:60ch}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(18px,3vw,40px);margin-top:26px}
 .three section{border-top:3px solid var(--red);padding-top:12px}.three .han{font-size:17px;line-height:1.85;margin:0;overflow-wrap:anywhere}.three .say{margin:0 0 12px;padding:10px 12px;background:var(--soft);font-size:15px}
+.tr{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.tr p{margin:0 0 12px;line-height:1.75}.tr p[lang=en]{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.65}.tr u{text-decoration-color:var(--red);text-decoration-thickness:1px;text-underline-offset:4px}
 .three summary{cursor:pointer;color:var(--red);min-height:44px;padding-top:9px;font-size:14px}
 @media(max-width:860px){.three{grid-template-columns:minmax(0,1fr);gap:26px}}
 </style>
@@ -52,7 +53,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}:focus
 <div class="band"><div class="in" id="more"></div></div></main>
 <footer class="band"><div class="in">
 <p>경문과 십익은 『周易』, 정이의 주석은 『伊川易傳』, 주희의 주석은 『周易本義』(문연각 사고전서본)입니다. 원문 전산본은 Kanseki Repository(kanripo.org)에서 가져왔습니다. 십익을 공자가 지었다는 것은 전통의 설이며, 오늘날 학계는 대체로 여러 사람이 뒤에 쓴 글로 봅니다.</p>
-<p>‘저자 번역’은 『버핏의 서재』의 번역입니다. ‘초벌 풀이’와 두 주석의 한 줄 요지는 AI(Claude)가 쓴 초안으로, 저자의 검토를 거치지 않았습니다. 요지는 괘사 주석의 앞부분을 바탕으로 했으니 원문과 함께 읽어 주세요.</p>
+<p>‘저자 번역’은 『버핏의 서재』의 번역입니다. ‘초벌 풀이’와 두 주석의 한 줄 요지는 AI(Claude)가 쓴 초안으로, 저자의 검토를 거치지 않았습니다. 단전의 한글과 영문 번역은 책에 실린 구절(밑줄)을 그대로 옮기고 나머지를 AI(Claude)가 초벌로 옮긴 것으로, 역시 저자의 검토를 거치지 않았습니다. 요지는 괘사 주석의 앞부분을 바탕으로 했으니 원문과 함께 읽어 주세요.</p>
 <p>책은 가상 대화이며 워런 버핏, 버크셔 해서웨이와 무관합니다.</p></div></footer>
 <script>
 {
@@ -62,7 +63,9 @@ const nm=h=>`${h.n}. ${h.ko}괘(${h.hanja})`,strip=t=>t.replace(/^.{2}[：、，
 const glyph=s=>`<svg viewBox="0 0 24 23" aria-hidden="true">${[...s].map((c,i)=>{const y=20-i*4;return c=='1'?`<rect y="${y}" width="24" height="2.4" fill="currentColor"/>`:`<rect y="${y}" width="10" height="2.4" fill="currentColor"/><rect x="14" y="${y}" width="10" height="2.4" fill="currentColor"/>`}).join('')}</svg>`;
 const REL={RESONATES_WITH:'공명',CONTRASTS_WITH:'대비',DEVELOPS:'계승과 변형',ILLUMINATES:'투자 장면'};
 const go=(a,b='괘사')=>{n=a;p=b;const i=['괘사','대상전',...L].indexOf(p);history.replaceState(null,'',`#hex-${n}${i?'-'+i:''}`);draw()};
-function note(who,sub,text,say){const t=text||'';const cut=t.length>280;return `<section><h3>${who} <span class="mut">${sub}</span></h3>${say?`<p class="say">${E(say)}.</p>`:''}${t?(cut?`<p class="han" lang="zh-Hant">${E(t.slice(0,240))}…</p><details><summary>이어서 ${t.length-240}자 더 읽기</summary><p class="han" lang="zh-Hant">${E(t.slice(240))}</p></details>`:`<p class="han" lang="zh-Hant">${E(t)}</p>`):`<p class="mut">이 자리에는 따로 단 주석이 없습니다.</p>`}</section>`}
+const au=s=>E(s).replace(/&#123;|\{/g,'<u>').replace(/&#125;|\}/g,'</u>');
+const tr=t=>`<div class="tr"><p>${au(t.ko)}</p><p lang="en">${au(t.en)}</p><p class="mut">${t.ko.includes('{')?'밑줄은 책에 실린 저자 번역, 나머지는 AI 초벌 번역(저자 검토 전)':'AI 초벌 번역(저자 검토 전)'}</p></div>`;
+function note(who,sub,text,say,t2){const t=text||'';const cut=!t2&&t.length>280;return `<section><h3>${who} <span class="mut">${sub}</span></h3>${say?`<p class="say">${E(say)}.</p>`:''}${t?(cut?`<p class="han" lang="zh-Hant">${E(t.slice(0,240))}…</p><details><summary>이어서 ${t.length-240}자 더 읽기</summary><p class="han" lang="zh-Hant">${E(t.slice(240))}</p></details>`:`<p class="han" lang="zh-Hant">${E(t)}</p>`):`<p class="mut">이 자리에는 따로 단 주석이 없습니다.</p>`}${t2?tr(t2):''}</section>`}
 function draw(){
  const h=D[n-1],T=h.text,k=h.ko_text[p];
  document.querySelectorAll('#grid button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===n));
@@ -73,7 +76,7 @@ function draw(){
  const extra=n<3&&p==='상효'?(n===1?'용구':'용육'):'';
  const con=p==='괘사'?T['단전']:p==='대상전'?T['대상전']:T[p+' 소상전']+(extra?' '+T[extra]+' '+T[extra+' 소상전']:'');
  const pull=w=>{const N=h.notes[w];const ks=p==='괘사'?['총론','괘사','단전']:p==='대상전'?['대상전']:[p,p+' 소상전',...(extra?[extra,extra+' 소상전']:[])];return ks.map(x=>N[x]).filter(Boolean).join(' ')};
- $('notes').innerHTML=note('공자','십익 '+(p==='괘사'?'단전':p==='대상전'?'대상전':'소상전'),con)+note('정이','이천역전',pull('정이'),p==='괘사'?h.gist['정이']:'')+note('주희','주역본의',pull('주희'),p==='괘사'?h.gist['주희']:'');
+ $('notes').innerHTML=note('공자','십익 '+(p==='괘사'?'단전':p==='대상전'?'대상전':'소상전'),con,'',p==='괘사'&&h.tuan)+note('정이','이천역전',pull('정이'),p==='괘사'?h.gist['정이']:'')+note('주희','주역본의',pull('주희'),p==='괘사'?h.gist['주희']:'');
  const W=h.wings;$('more').innerHTML='<h2>십익이 이 괘에 대해 더 말한 것</h2>'+[...(T['문언전']?[['문언전',T['문언전']]]:[]),...Object.entries(W)].map(([a,b])=>`<h3>${a}</h3><p class="han" lang="zh-Hant">${E(b)}</p>`).join('');
  const I=Object.entries(h.ideas);
  $('ideas').innerHTML=I.length?'<h2>『버핏의 서재』에서 길어 올린 생각</h2>'+I.map(([c,ls])=>`<article><h3>${E(c)}</h3>${ls.map(l=>`<p><b>${REL[l.r]}</b> ${E(l.to)}: ${E(l.why)}. <span class="mut">${l.ch===30?'저자 후기':l.ch+'장'}, ${E(l.voice)}</span></p>`).join('')}</article>`).join('')+(h.ask.length?`<h3>책이 남긴 물음</h3>${h.ask.map(a=>`<p>${E(a)}</p>`).join('')}`:'')
@@ -95,7 +98,7 @@ function net(h){
 function route(){const m=/^#hex-(\d+)(?:-(\d))?$/.exec(location.hash);if(m&&+m[1]>=1&&+m[1]<=64){n=+m[1];p=['괘사','대상전',...L][+(m[2]||0)]||'괘사'}draw()}
 fetch('iching.json').then(r=>r.json()).then(d=>{D=d;
  $('grid').innerHTML=D.map(h=>`<button data-n="${h.n}" aria-label="${nm(h)}">${glyph(h.lines)}${h.ko}</button>`).join('');
- const hay=D.map(h=>[h.ko+'괘',h.hanja,h.pinyin,h.n,...Object.values(h.text),...Object.values(h.ko_text).map(x=>x.t),...Object.keys(h.ideas)].join(' ').toLowerCase());
+ const hay=D.map(h=>[h.ko+'괘',h.hanja,h.pinyin,h.n,...Object.values(h.text),...Object.values(h.ko_text).map(x=>x.t),h.tuan.ko,h.tuan.en,...Object.keys(h.ideas)].join(' ').replace(/[{}]/g,'').toLowerCase());
  $('find').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#grid button').forEach((b,i)=>b.classList.toggle('off',!!q&&!hay[i].includes(q)))});
  $('find').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=document.querySelector('#grid button:not(.off)');b&&go(+b.dataset.n)}});
  document.addEventListener('click',e=>{const a=e.target.closest('[data-n]'),b=e.target.closest('[data-p]');if(a){go(+a.dataset.n);if(a.closest('svg#net'))scrollTo({top:0})}else if(b)go(n,b.dataset.p)});
