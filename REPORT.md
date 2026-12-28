@@ -2,7 +2,7 @@
 
 | 채점 기준 | 확인할 곳 |
 | --- | --- |
-| 엔드투엔드 구동과 제출물의 완결성 | 공개 사이트 [thewisestinvestor.com](https://thewisestinvestor.com/)과 [64괘 주석 지도](https://thewisestinvestor.com/reader/)(이 과제를 독자용으로 넓힌 정적 웹 페이지이며, 에이전트는 위 명령으로 실행), [4. 에이전트 구조](#4-에이전트-구조), [6. 데모와 회고](#6-데모와-회고)의 화면 캡처 |
+| 엔드투엔드 구동과 제출물의 완결성 | 스트림릿 앱 [`app.py`](app.py)(`streamlit run app.py`, API 키 없이 실행), 공개 사이트 [thewisestinvestor.com](https://thewisestinvestor.com/)과 [64괘 주석 지도](https://thewisestinvestor.com/reader/)(이 과제를 독자용으로 넓힌 정적 웹 페이지이며, 질문에 답하는 에이전트는 스트림릿 앱에서 실행), [4. 에이전트 구조](#4-에이전트-구조), [6. 데모와 회고](#6-데모와-회고)의 화면 캡처 |
 | 스키마 변경의 타당성과 시각화 비교 | [2. 스키마 변경](#2-스키마-변경), [3. 시각화 비교](#3-시각화-비교), `output/compare.html` |
 | 확인 문항 점검과 원인 기록 | [5. 확인 결과](#5-확인-결과), `data/checks.csv`, `data/judgments.csv`, `output/checks_result.csv` |
 
