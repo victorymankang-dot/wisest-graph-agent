@@ -68,7 +68,7 @@ const glyph=s=>`<svg viewBox="0 0 24 23" aria-hidden="true">${[...s].map((c,i)=>
 const REL={RESONATES_WITH:'공명',CONTRASTS_WITH:'대비',DEVELOPS:'계승과 변형',ILLUMINATES:'투자 장면'};
 const go=(a,b='괘사')=>{n=a;p=b;const i=['괘사','대상전',...L].indexOf(p);try{history.replaceState(null,'',`#hex-${n}${i?'-'+i:''}`)}catch(e){}draw()};
 const au=s=>E(s).replace(/&#123;|\{/g,'<u>').replace(/&#125;|\}/g,'</u>');
-const tr=t=>`<div class="tr"><p>${au(t.ko)}</p><p lang="en">${au(t.en)}</p><p class="mut">${t.ko.includes('{')?'밑줄은 책에 실린 저자 번역, 나머지는 AI 초벌 번역(저자 검토 전)':'AI 초벌 번역(저자 검토 전)'}</p></div>`;
+const tr=t=>`<div class="tr"><p>${au(t.ko)}</p><p lang="en">${au(t.en)}</p><p class="mut">${t.ko.includes('{')?'밑줄은 『버핏의 서재』에 실린 번역, 나머지는 AI(Claude) 작성 초안':'AI(Claude) 작성 초안'}</p></div>`;
 function note(who,sub,text,say,t2){const t=text||'';const cut=!t2&&t.length>280;return `<section><h3>${who} <span class="mut">${sub}</span></h3>${say?`<p class="say">${E(say)}.</p>`:''}${t?(cut?`<p class="han" lang="zh-Hant">${E(t.slice(0,240))}…</p><details><summary>이어서 ${t.length-240}자 더 읽기</summary><p class="han" lang="zh-Hant">${E(t.slice(240))}</p></details>`:`<p class="han" lang="zh-Hant">${E(t)}</p>`):`<p class="mut">이 자리에는 따로 단 주석이 없습니다.</p>`}${t2?tr(t2):''}</section>`}
 function draw(){
  const h=D[n-1],T=h.text,k=h.ko_text[p];
