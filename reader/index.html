@@ -83,7 +83,7 @@ function draw(){
  $('notes').innerHTML=note('공자','십익 '+(p==='괘사'?'단전':p==='대상전'?'대상전':'소상전'),con,'',p==='괘사'&&h.tuan)+note('정이','이천역전',pull('정이'),p==='괘사'?h.gist['정이']:'')+note('주희','주역본의',pull('주희'),p==='괘사'?h.gist['주희']:'');
  const W=h.wings;$('more').innerHTML='<h2>십익이 이 괘에 대해 더 말한 것</h2>'+[...(T['문언전']?[['문언전',T['문언전']]]:[]),...Object.entries(W)].map(([a,b])=>`<h3>${a}</h3><p class="han" lang="zh-Hant">${E(b)}</p>`).join('');
  const I=Object.entries(h.ideas);
- $('ideas').innerHTML=I.length?'<h2>『버핏의 서재』에서 길어 올린 생각</h2>'+I.map(([c,ls])=>`<article><h3>${E(c)}</h3>${ls.map(l=>`<p><b>${REL[l.r]}</b> ${E(l.to)}: ${E(l.why)}. <span class="mut">${l.ch===30?'저자 후기':l.ch+'장'}, ${E(l.voice)}</span></p>`).join('')}</article>`).join('')+(h.ask.length?`<h3>책이 남긴 물음</h3>${h.ask.map(a=>`<p>${E(a)}</p>`).join('')}`:'')
+ $('ideas').innerHTML=I.length?'<h2>『버핏의 서재』에서 길어 올린 생각</h2>'+I.map(([c,ls])=>`<article><h3>${E(c)}</h3>${ls.map(l=>`<p><b>${REL[l.r]}</b> ${E(l.to)}: ${E(l.why)}. <span class="mut">${l.ch===30?'저자 후기':l.ch+'장'}${l.voice==='Claude 답변'?'':', '+E(l.voice)}</span></p>`).join('')}</article>`).join('')+(h.ask.length?`<h3>책이 남긴 물음</h3>${h.ask.map(a=>`<p>${E(a)}</p>`).join('')}`:'')
   :`<h2>${h.n>30?'2권에서 이어질 자리':'아직 이어지지 않은 자리'}</h2><p>1권의 생각과 직접 이어진 관계는 아직 없습니다. 그래프에서 이웃한 괘와 겹치는 말을 따라가 보세요.</p>`;
  net(h);
 }
